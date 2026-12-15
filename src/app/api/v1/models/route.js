@@ -17,6 +17,7 @@ import { resolveCursorModels } from "open-sse/services/cursorModels.js";
 import { updateProviderCredentials } from "@/sse/services/tokenRefresh";
 import { resolveConnectionProxyConfig } from "@/lib/network/connectionProxy";
 import { capabilitiesFromServiceKind, getCapabilitiesForModel } from "open-sse/providers/capabilities.js";
+import { getThinkingLevels } from "open-sse/providers/thinkingLevels.js";
 
 // Per-provider live model resolvers. Each receives a connection record and
 // returns { models: [{ id, name? }, ...] } | null on failure.
@@ -480,7 +481,12 @@ export async function buildModelsList(kindFilter, options = {}) {
         const caps = liveCapabilitiesById.get(modelId)
           || capabilitiesFromServiceKind(customKind || liveKind)
           || (kind === LLM_KIND ? getCapabilitiesForModel(providerId, modelId) : null);
-        if (caps) model.capabilities = caps;
+        if (caps) {
+          const thinkingLevels = kind === LLM_KIND ? getThinkingLevels(providerId, modelId) : null;
+          model.capabilities = Array.isArray(thinkingLevels) && thinkingLevels.length
+            ? { ...caps, thinkingLevels }
+            : caps;
+        }
         models.push(model);
       }
 

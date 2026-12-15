@@ -6,7 +6,7 @@ NineRouter é uma distribuição independente, experimental, baseada no projeto 
 
 ## Interface
 
-Capturas da edição compilada em uma instalação limpa, sem contas reais.
+Oito capturas refeitas em 15/12/2026 a partir da edição compilada, em instalação limpa, sem contas reais.
 
 ![Free First — provedores gratuitos em primeiro lugar](docs/screenshots/01-providers-free-first.png)
 
@@ -20,6 +20,12 @@ Capturas da edição compilada em uma instalação limpa, sem contas reais.
 |---|---|
 | ![Cotas](docs/screenshots/05-quota.png) | ![Topologia](docs/screenshots/06-usage-topology-demo.png) |
 
+| Token Saver | Endpoint e chaves |
+|---|---|
+| ![Economia de tokens](docs/screenshots/07-token-saver.png) | ![Endpoint](docs/screenshots/08-endpoint.png) |
+
+O endpoint da captura utiliza uma porta temporária de teste.
+
 A topologia usa conexões e eventos sintéticos exclusivamente para demonstrar a animação; nenhuma inferência real foi executada.
 
 ## Recursos
@@ -32,10 +38,15 @@ A topologia usa conexões e eventos sintéticos exclusivamente para demonstrar a
 | Usage | Métricas, histórico e topologia animada de conexões |
 | Quota Tracker | Cotas informadas pelas rotas compatíveis |
 | Token Saver | Ferramentas de economia de contexto |
+| Catálogo | Metadados de janela de contexto e níveis de reasoning em /v1/models quando declarados |
 | Media Providers | Rotas de imagem, voz, embedding, vídeo e web conforme disponibilidade |
 | CLI Tools | Integrações opcionais com ferramentas de desenvolvimento |
 
 **Free First não significa gratuito ilimitado.** Uma rota pode exigir conta, chave, plano ou ter cotas variáveis. Rotas não homologadas ou encerradas permanecem separadas. Não execute testes de provedores sem conferir possíveis custos.
+
+## Atualização de catálogo — 15/12/2026
+
+O catálogo Codex recebeu oito identificadores adicionais. A API de modelos passou a anunciar níveis de reasoning por formato de provedor e metadados específicos de contexto, incluindo o padrão Gemini 4. Esses metadados não são comprovação de acesso, gratuidade, inferência ou capacidade efetiva do modelo; confirme na sua conta.
 
 ## Instalação a partir do código
 
@@ -80,6 +91,6 @@ A atualização desta edição é por Git. O pacote npm original 9router não co
 
 MIT. Copyright original (c) 2024–2026 decolua e colaboradores; veja [LICENSE](LICENSE). NineRouter é uma distribuição independente, não afiliada oficialmente ao projeto original. Créditos ao [9Router](https://github.com/decolua/9router) e às bibliotecas e provedores integrados. Os logotipos de terceiros identificam serviços e não implicam parceria.
 
-**Validação desta edição:** instalação independente, compilação standalone, 179 rotas geradas, quatro larguras de tela verificadas, seis capturas e zero erros JavaScript coletados no ensaio visual. Sem homologação completa de inferência externa. Auditoria npm de produção reduziu 15 ocorrências para duas (uma alta e uma moderada, relacionadas a Monaco/DOMPurify; nenhuma crítica). Não exponha o servidor à internet.
+**Validação desta atualização:** build standalone, dois testes direcionados de metadados aprovados e ensaio visual com oito capturas, quatro larguras de tela (390, 867, 1280 e 1465 px), sem overflow dos cartões nem erros JavaScript coletados. Sem testes reais de inferência externa ou nova auditoria completa de dependências.
 
 **Status:** desenvolvimento experimental. A validação local não substitui uma auditoria completa de segurança nem garante autenticação e inferência em todos os provedores.
