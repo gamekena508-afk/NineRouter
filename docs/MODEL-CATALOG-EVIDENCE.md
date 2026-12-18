@@ -20,3 +20,8 @@ Test IDs: 0 voice/irony; 1 Jev survival JSON; 2 promise; 3 long history promise;
 - OpenRouter official references: https://openrouter.ai/collections/free-models/ and https://openrouter.ai/pricing.
 
 Do not automatically change disabled models, routing, combos, or provider accounts from a benchmark. Manual test status in the current view takes precedence, then recent local logs, then historical benchmark. Every recorded issue remains inspectable. Catalog pricing and availability are independent.
+
+## V109 — historical reconciliation
+The Kutter V17/V19 generator references a 657-row 2026-12-10 audit. 656 model identifiers were imported; one non-model pending-catalog placeholder was omitted. Historical status, timing, token counts and eligibility are preserved without raw prompts, credentials or account details. Cloudflare: Llama 70B, Mistral Small 24B and Qwen2.5 Coder 32B had HTTP 200; DeepSeek distill and QwQ are deprecated. A fresh 429 does not erase prior success. The provider groups add Previously working / current issues and lifetime successful local log counts. Pending and protocol ambiguity are not permanent model failures. Free tier/trial availability is historical and account-dependent.
+
+Deployment: user-requested interface updates are complete only after building and restarting the actual router serving port 20127, verifying new PID/build/HTTP health and opening the impacted provider page. Preserve data, routes and other services; report any unmet verification explicitly.

@@ -16,7 +16,7 @@ import { fetchSuggestedModels } from "@/shared/utils/providerModelsFetcher";
 import { getProviderCustomModelRows } from "@/shared/utils/providerCustomModels";
 import ModelRow from "./ModelRow";
 import CatalogGroups, { useCatalogEvidence } from "./CatalogGroups";
-import { benchmarkFor } from "@/shared/utils/catalogEvidence.mjs";
+import { benchmarkFor, auditFor } from "@/shared/utils/catalogEvidence.mjs";
 import PassthroughModelsSection from "./PassthroughModelsSection";
 import CompatibleModelsSection from "./CompatibleModelsSection";
 import ConnectionRow from "./ConnectionRow";
@@ -1107,6 +1107,14 @@ export default function ProviderDetailPage() {
 
     const combined = new Map();
     for (const m of [...allModels, ...catalogEvidence.catalog]) combined.set(m.id,{...combined.get(m.id),...m});
+    for (const row of auditFor(providerStorageAlias)) {
+      const id=row.id.slice(providerStorageAlias.length+1);
+      if (!combined.has(id)) combined.set(id,{id,name:id+" (historical audit)"});
+    }
+    for (const id of Object.keys(catalogEvidence.models)) {
+      const raw=id.startsWith(providerStorageAlias+"/") ? id.slice(providerStorageAlias.length+1) : id;
+      if (!combined.has(raw)) combined.set(raw,{id:raw,name:raw+" (local logs)"});
+    }
     for (const a of benchmarkFor(providerStorageAlias)) {
       const id = a.route.slice(providerStorageAlias.length + 1);
       if (!combined.has(id)) combined.set(id,{id,name:id + " (historical benchmark)"});

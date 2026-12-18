@@ -1,0 +1,6314 @@
+{
+  "schemaVersion": 1,
+  "source": "2026-12-10 model audit referenced by Kutter V17/V19",
+  "sourceRows": 657,
+  "rows": [
+    {
+      "id": "bpm/deepseek-v3-1-250821",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "DEPRECATED",
+      "eligibility": "not_eligible_discontinued",
+      "access_category": "DOCUMENTED_DEACTIVATED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/deepseek-v4-1-flash-260910",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "bpm/deepseek-v4-1-flash-261017",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "bpm/deepseek-v4-1-flash-economy-261017",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "INCONCLUSIVE",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "http": "400",
+      "total_ms": "1327",
+      "price_input_usd_per_m": "0.12",
+      "price_output_usd_per_m": "0.48",
+      "tested_at": "2026-12-10"
+    },
+    {
+      "id": "bpm/deepseek-v4-flash-260425",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "0.44",
+      "price_output_usd_per_m": "1.32"
+    },
+    {
+      "id": "bpm/deepseek-v4-flash-ga-260731",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "0.44",
+      "price_output_usd_per_m": "1.32"
+    },
+    {
+      "id": "bpm/deepseek-v4-pro-260425",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "1.32",
+      "price_output_usd_per_m": "3.96"
+    },
+    {
+      "id": "bpm/deepseek-v4-pro-ga-260813",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "1.32",
+      "price_output_usd_per_m": "3.96"
+    },
+    {
+      "id": "bpm/dola-seed-2-1-turbo-260628",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "2.5"
+    },
+    {
+      "id": "bpm/dola-seedream-5-0-flash-260915",
+      "provider": "bpm",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/dola-seedream-5-0-pro-260628",
+      "provider": "bpm",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/dola-seedream-5-5-261028",
+      "provider": "bpm",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/dreamina-seedance-2-0-260128",
+      "provider": "bpm",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/dreamina-seedance-2-0-fast-260128",
+      "provider": "bpm",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/dreamina-seedance-2-0-mini-260615",
+      "provider": "bpm",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/dreamina-seedance-2-5-260628",
+      "provider": "bpm",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/dreamina-seedance-2-5-flash-261115",
+      "provider": "bpm",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/glm-5-2-260617",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "1.4",
+      "price_output_usd_per_m": "4.4"
+    },
+    {
+      "id": "bpm/glm-5-3-flash-260828",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "bpm/hitem3d-2-0-251223",
+      "provider": "bpm",
+      "modality": "3d",
+      "status": "PENDING",
+      "eligibility": "excluded_from_free_only_3d",
+      "access_category": "3D_EXCLUDED_FROM_FREE_TOKENS_ONLY_MODE",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/hyper3d-gen2-260112",
+      "provider": "bpm",
+      "modality": "3d",
+      "status": "PENDING",
+      "eligibility": "excluded_from_free_only_3d",
+      "access_category": "3D_EXCLUDED_FROM_FREE_TOKENS_ONLY_MODE",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/seed-2-0-lite-260428",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "2.0"
+    },
+    {
+      "id": "bpm/seed-2-0-mini-260428",
+      "provider": "bpm",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.4"
+    },
+    {
+      "id": "bpm/seed-translation-250915",
+      "provider": "bpm",
+      "modality": "translation",
+      "status": "PENDING",
+      "eligibility": "exact_id_unverified",
+      "access_category": "EXACT_ID_NOT_FOUND_IN_OFFICIAL_LIVE_CATALOG",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/seedance-1-0-pro-250528",
+      "provider": "bpm",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/seedance-1-0-pro-fast-251015",
+      "provider": "bpm",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/seedream-3-0-t2i-250415",
+      "provider": "bpm",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "deprecated_family_alias_not_confirmed",
+      "access_category": "LEGACY_ALIAS_OF_DEACTIVATED_FAMILY_ID_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/seedream-4-0-20260415",
+      "provider": "bpm",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "exact_id_unverified",
+      "access_category": "EXACT_ID_NOT_FOUND_IN_OFFICIAL_LIVE_CATALOG",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/seedream-4-0-250828",
+      "provider": "bpm",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/seedream-4-5-251128",
+      "provider": "bpm",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "bpm/seedream-5-0-260128",
+      "provider": "bpm",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "free_trial_conditional_no_current_account_proof",
+      "access_category": "FREE_TRIAL_PUBLIC_ACCOUNT_GUARD_UNVERIFIED",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "cf",
+      "provider": "alias",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "cf/@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+      "provider": "cf",
+      "modality": "text",
+      "status": "DEPRECATED",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "DESCONTINUADO_OFICIAL_2026_11_20",
+      "price_input_usd_per_m": "0.497",
+      "price_output_usd_per_m": "4.881"
+    },
+    {
+      "id": "cf/@cf/meta/llama-3.1-70b-instruct-fp8-fast",
+      "provider": "cf",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "FRANQUIA_PUBLICA_10000_NEURONIOS_DIA; SALDO_DA_CONTA_NAO_CONFIRMADO",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "676",
+      "total_ms": "3271",
+      "completion_tokens": "75",
+      "quality_median_ttft_ms": "439.0",
+      "quality_median_total_ms": "1925.0",
+      "price_input_usd_per_m": "0.293",
+      "price_output_usd_per_m": "2.253",
+      "tested_at": "2026-12-10"
+    },
+    {
+      "id": "cf/@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "provider": "cf",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "FRANQUIA_PUBLICA_10000_NEURONIOS_DIA; SALDO_DA_CONTA_NAO_CONFIRMADO",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "751",
+      "total_ms": "1720",
+      "completion_tokens": "58",
+      "quality_median_ttft_ms": "458.5",
+      "quality_median_total_ms": "972.5",
+      "price_input_usd_per_m": "0.351",
+      "price_output_usd_per_m": "0.555",
+      "tested_at": "2026-12-10"
+    },
+    {
+      "id": "cf/@cf/qwen/qwen2.5-coder-32b-instruct",
+      "provider": "cf",
+      "modality": "code",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "FRANQUIA_CF_PUBLICA_10000_NEURONIOS_DIA; UMA_CONTA_WORKERS_FREE_VERIFICADA",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "860",
+      "total_ms": "1094",
+      "completion_tokens": "11",
+      "prompt_tokens": "4082",
+      "price_input_usd_per_m": "0.66",
+      "price_output_usd_per_m": "1.0",
+      "tested_at": "2026-12-10T20:49:57.591011+00:00",
+      "declared_context": 1000000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "cf/@cf/qwen/qwq-32b",
+      "provider": "cf",
+      "modality": "text",
+      "status": "DEPRECATED",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "DESCONTINUADO_OFICIAL_2026_11_20",
+      "price_input_usd_per_m": "0.66",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "codex-ag-reserva",
+      "provider": "alias",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "codex-com-reserva",
+      "provider": "alias",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "cx/gpt-5.6-luna",
+      "provider": "cx",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "included_allowance_unverified",
+      "access_category": "COTA_DE_SESSAO_DISPONIVEL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "True",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "1469",
+      "total_ms": "1531",
+      "completion_tokens": "8",
+      "prompt_tokens": "4494",
+      "tested_at": "2026-12-10T20:21:01.386752+00:00",
+      "declared_context": 272000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "cx/gpt-5.6-luna-review",
+      "provider": "cx",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "review_alias_unverified",
+      "access_category": "ALIAS_REVISAO_COTA_DISPONIVEL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "True",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "844",
+      "total_ms": "1203",
+      "completion_tokens": "21",
+      "prompt_tokens": "4516",
+      "tested_at": "2026-12-10T20:21:05.058989+00:00",
+      "declared_context": 272000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "cx/gpt-5.6-terra",
+      "provider": "cx",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "included_allowance_unverified",
+      "access_category": "COTA_DE_SESSAO_DISPONIVEL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "True",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "1719",
+      "total_ms": "1781",
+      "completion_tokens": "8",
+      "prompt_tokens": "4494",
+      "tested_at": "2026-12-10T20:21:03.628669+00:00",
+      "declared_context": 272000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "cx/gpt-5.6-terra-review",
+      "provider": "cx",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "review_alias_unverified",
+      "access_category": "ALIAS_REVISAO_COTA_DISPONIVEL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "True",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "954",
+      "total_ms": "1594",
+      "completion_tokens": "27",
+      "prompt_tokens": "4516",
+      "tested_at": "2026-12-10T20:21:07.455503+00:00",
+      "declared_context": 272000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "gemini",
+      "provider": "alias",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "gemini/antigravity-preview-05-2026",
+      "provider": "gemini",
+      "modality": "special",
+      "status": "DEPRECATED",
+      "eligibility": "cost_unverified",
+      "access_category": "DESCONTINUADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/antigravity-preview-09-2026",
+      "provider": "gemini",
+      "modality": "special",
+      "status": "PENDING",
+      "eligibility": "variable_agent_cost",
+      "access_category": "CUSTO_VARIAVEL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/antigravity-preview-latest",
+      "provider": "gemini",
+      "modality": "special",
+      "status": "PENDING",
+      "eligibility": "alias_cost_unverified",
+      "access_category": "ALIAS",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/deep-research-max-preview-04-2026",
+      "provider": "gemini",
+      "modality": "special",
+      "status": "PENDING",
+      "eligibility": "variable_agent_cost",
+      "access_category": "CUSTO_VARIAVEL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/deep-research-preview-04-2026",
+      "provider": "gemini",
+      "modality": "special",
+      "status": "PENDING",
+      "eligibility": "variable_agent_cost",
+      "access_category": "CUSTO_VARIAVEL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/gemini-2.5-computer-use-preview-10-2025",
+      "provider": "gemini",
+      "modality": "special",
+      "status": "DEPRECATED",
+      "eligibility": "cost_unverified",
+      "access_category": "DESCONTINUADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/gemini-3-flash-preview",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "GRATUITA_DISPONIVEL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "http": "200",
+      "ttft_ms": "2204",
+      "total_ms": "2250",
+      "completion_tokens": "4",
+      "prompt_tokens": "2010",
+      "quality_median_ttft_ms": "843",
+      "quality_median_total_ms": "1203",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "3",
+      "tested_at": "2026-12-10T20:07:55.741582+00:00",
+      "declared_context": 1048576,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "gemini/gemini-3.1-flash-lite",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "UNAVAILABLE",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "GRATUITA_DISPONIVEL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "total_ms": "8003",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "1.5",
+      "tested_at": "2026-12-10"
+    },
+    {
+      "id": "gemini/gemini-3.1-flash-lite-preview",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "DEPRECATED",
+      "eligibility": "cost_unverified",
+      "access_category": "DESCONTINUADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/gemini-3.1-pro-preview-customtools",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified",
+      "access_category": "CUSTO_ID_NAO_CONFIRMADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/gemini-3.5-flash",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "REDIRECIONADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "3.75"
+    },
+    {
+      "id": "gemini/gemini-3.5-flash-lite",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "RATE_LIMIT",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "GRATUITA_DISPONIVEL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "http": "429",
+      "ttft_ms": "2329",
+      "total_ms": "3243",
+      "completion_tokens": "49",
+      "quality_median_ttft_ms": "668",
+      "quality_median_total_ms": "926",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "2.5",
+      "tested_at": "2026-12-10"
+    },
+    {
+      "id": "gemini/gemini-3.6-flash",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "UNAVAILABLE",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "GRATUITA_DISPONIVEL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "total_ms": "8016",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "3.75",
+      "tested_at": "2026-12-10T20:08:03.805818+00:00"
+    },
+    {
+      "id": "gemini/gemini-3.7-flash",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "REDIRECIONADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "3.75"
+    },
+    {
+      "id": "gemini/gemini-3.8-flash",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "TEST_CONFIG_ERROR",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "GRATUITA_DISPONIVEL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "True",
+      "http": "400",
+      "total_ms": "2547",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "3.75",
+      "tested_at": "2026-12-10T20:08:24.954894+00:00"
+    },
+    {
+      "id": "gemini/gemini-4-argon",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "access_category": "PAGO_REDIRECIONAMENTO_PROGRAMADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "4",
+      "price_output_usd_per_m": "20"
+    },
+    {
+      "id": "gemini/gemini-4-carbon",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "access_category": "PAGO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "4",
+      "price_output_usd_per_m": "20"
+    },
+    {
+      "id": "gemini/gemini-4-hydrogen",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "PARTIAL",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "GRATUITA_DISPONIVEL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "True",
+      "http": "200",
+      "total_ms": "3125",
+      "completion_tokens": "16",
+      "prompt_tokens": "2042",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "7.5",
+      "tested_at": "2026-12-10T20:08:28.136984+00:00"
+    },
+    {
+      "id": "gemini/gemini-4-neon",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "access_category": "PAGO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "3",
+      "price_output_usd_per_m": "15"
+    },
+    {
+      "id": "gemini/gemini-flash-latest",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "alias_cost_unverified",
+      "access_category": "ALIAS",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/gemini-flash-lite-latest",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "alias_cost_unverified",
+      "access_category": "ALIAS",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/gemini-nano-banana-2.1",
+      "provider": "gemini",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "access_category": "PAGO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "7.5"
+    },
+    {
+      "id": "gemini/gemini-omni-1.1-flash",
+      "provider": "gemini",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "access_category": "REDIRECIONADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "9"
+    },
+    {
+      "id": "gemini/gemini-omni-1.2-flash",
+      "provider": "gemini",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "access_category": "PAGO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "9"
+    },
+    {
+      "id": "gemini/gemini-omni-flash-preview",
+      "provider": "gemini",
+      "modality": "multimodal",
+      "status": "DEPRECATED",
+      "eligibility": "cost_unverified",
+      "access_category": "DESCONTINUADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/gemini-pro-latest",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "alias_cost_unverified",
+      "access_category": "ALIAS",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/gemini-robotics-er-2-preview",
+      "provider": "gemini",
+      "modality": "special",
+      "status": "PARTIAL",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "GRATUITA_DISPONIVEL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "True",
+      "http": "200",
+      "ttft_ms": "797",
+      "total_ms": "797",
+      "completion_tokens": "12",
+      "prompt_tokens": "2028",
+      "price_input_usd_per_m": "1",
+      "price_output_usd_per_m": "5",
+      "tested_at": "2026-12-10T20:08:28.979118+00:00"
+    },
+    {
+      "id": "gemini/gemma-4-26b-a4b-it",
+      "provider": "gemini",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "GRATUITA_FAMILIA_ID_A_CONFIRMAR",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gemini/nano-banana-pro-preview",
+      "provider": "gemini",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "cost_unverified",
+      "access_category": "CUSTO_ID_NAO_CONFIRMADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "gpt-5.6-luna",
+      "provider": "alias",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "gpt-5.6-terra",
+      "provider": "alias",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "gpt-6-luna",
+      "provider": "alias",
+      "modality": "alias",
+      "status": "WORKS",
+      "eligibility": "cost_unverified",
+      "http": "200",
+      "ttft_ms": "4869",
+      "total_ms": "5479",
+      "completion_tokens": "36",
+      "tested_at": "2026-12-10",
+      "declared_context": null,
+      "router_reasoning": null,
+      "router_tools": null
+    },
+    {
+      "id": "groq/allam-2-7b",
+      "provider": "groq",
+      "modality": "text",
+      "status": "PARTIAL",
+      "eligibility": "cost_unverified",
+      "access_category": "FRANQUIA_GRATUITA_GROQ_ORG_VERIFICADA",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "391",
+      "total_ms": "437",
+      "completion_tokens": "65",
+      "prompt_tokens": "17",
+      "tested_at": "2026-12-10T20:59:03.496391+00:00"
+    },
+    {
+      "id": "groq/canopylabs/orpheus-arabic-saudi",
+      "provider": "groq",
+      "modality": "tts",
+      "status": "PENDING",
+      "eligibility": "free_tier_account_unverified",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False"
+    },
+    {
+      "id": "groq/canopylabs/orpheus-v1-english",
+      "provider": "groq",
+      "modality": "tts",
+      "status": "PENDING",
+      "eligibility": "free_tier_account_unverified",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False"
+    },
+    {
+      "id": "groq/meta-llama/llama-prompt-guard-2-22m",
+      "provider": "groq",
+      "modality": "moderation",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "FRANQUIA_GRATUITA_GROQ_ORG_VERIFICADA",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "406",
+      "total_ms": "406",
+      "completion_tokens": "0",
+      "prompt_tokens": "2015",
+      "price_input_usd_per_m": "0.03",
+      "price_output_usd_per_m": "0.03",
+      "tested_at": "2026-12-10T21:00:09.158569+00:00"
+    },
+    {
+      "id": "groq/meta-llama/llama-prompt-guard-2-86m",
+      "provider": "groq",
+      "modality": "moderation",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "FRANQUIA_GRATUITA_GROQ_ORG_VERIFICADA",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "391",
+      "total_ms": "391",
+      "completion_tokens": "0",
+      "prompt_tokens": "2016",
+      "price_input_usd_per_m": "0.04",
+      "price_output_usd_per_m": "0.04",
+      "tested_at": "2026-12-10T21:00:11.151812+00:00"
+    },
+    {
+      "id": "groq/openai/gpt-oss-120b",
+      "provider": "groq",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "FRANQUIA_GRATUITA_GROQ_ORG_VERIFICADA",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "640",
+      "total_ms": "656",
+      "completion_tokens": "27",
+      "prompt_tokens": "80",
+      "quality_median_ttft_ms": "625",
+      "quality_median_total_ms": "687",
+      "price_input_usd_per_m": "0.33",
+      "price_output_usd_per_m": "0.71",
+      "tested_at": "2026-12-10T20:59:05.720515+00:00",
+      "declared_context": 128000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "groq/openai/gpt-oss-20b",
+      "provider": "groq",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "FRANQUIA_GRATUITA_GROQ_ORG_VERIFICADA",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "True",
+      "http": "200",
+      "ttft_ms": "328",
+      "total_ms": "328",
+      "completion_tokens": "23",
+      "prompt_tokens": "80",
+      "quality_median_ttft_ms": "375",
+      "quality_median_total_ms": "375",
+      "price_input_usd_per_m": "0.17",
+      "price_output_usd_per_m": "0.36",
+      "tested_at": "2026-12-10T20:59:18.730804+00:00",
+      "declared_context": 128000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "groq/openai/gpt-oss-safeguard-20b",
+      "provider": "groq",
+      "modality": "moderation",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "FRANQUIA_GRATUITA_GROQ_ORG_VERIFICADA",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "359",
+      "total_ms": "391",
+      "completion_tokens": "57",
+      "prompt_tokens": "146",
+      "price_input_usd_per_m": "0.17",
+      "price_output_usd_per_m": "0.36",
+      "tested_at": "2026-12-10T20:59:16.766633+00:00"
+    },
+    {
+      "id": "groq/qwen/qwen3.6-27b",
+      "provider": "groq",
+      "modality": "text",
+      "status": "PARTIAL",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "RETIRED_FROM_GROQ_FREE_DEVELOPER; NOT_ELIGIBLE_FOR_FREE_RETEST",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "773",
+      "total_ms": "1037",
+      "completion_tokens": "128",
+      "tested_at": "2026-12-10"
+    },
+    {
+      "id": "groq/qwen/qwen3.8-27b",
+      "provider": "groq",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "FRANQUIA_GRATUITA_GROQ_ORG_VERIFICADA",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "641",
+      "total_ms": "641",
+      "completion_tokens": "5",
+      "prompt_tokens": "21",
+      "quality_median_ttft_ms": "343",
+      "quality_median_total_ms": "421",
+      "price_input_usd_per_m": "0.8",
+      "price_output_usd_per_m": "4.0",
+      "tested_at": "2026-12-10T21:00:07.384503+00:00",
+      "declared_context": 262144,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "kurt",
+      "provider": "alias",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "mmf/mimo-auto",
+      "provider": "mmf",
+      "modality": "text",
+      "status": "UNAVAILABLE",
+      "eligibility": "free_offer_ended",
+      "http": "502",
+      "total_ms": "3328",
+      "tested_at": "2026-12-10T15:47:52.080873+00:00"
+    },
+    {
+      "id": "nvidia/bigcode/starcoder2-15b",
+      "provider": "nvidia",
+      "modality": "code",
+      "status": "DEPRECATED",
+      "eligibility": "free_tier_account_unverified"
+    },
+    {
+      "id": "nvidia/fastino/gliner2-pii",
+      "provider": "nvidia",
+      "modality": "special",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "access_category": "FREE_ENDPOINT_LISTED_ACCOUNT_QUOTA_UNVERIFIED",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "1063",
+      "total_ms": "1063",
+      "completion_tokens": "0",
+      "prompt_tokens": "2000",
+      "tested_at": "2026-12-10T21:14:41.674435+00:00"
+    },
+    {
+      "id": "nvidia/google/gemma-3-12b-it",
+      "provider": "nvidia",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified",
+      "requires_retest_for_model_verdict": "False"
+    },
+    {
+      "id": "nvidia/google/gemma-3-4b-it",
+      "provider": "nvidia",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified",
+      "requires_retest_for_model_verdict": "False"
+    },
+    {
+      "id": "nvidia/minimaxai/minimax-m3.1-flash",
+      "provider": "nvidia",
+      "modality": "text",
+      "status": "UNAVAILABLE",
+      "eligibility": "free_tier_account_unverified",
+      "total_ms": "8013",
+      "tested_at": "2026-12-10"
+    },
+    {
+      "id": "nvidia/mistralai/mistral-large-4-1t-a52b",
+      "provider": "nvidia",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "2157",
+      "total_ms": "2157",
+      "completion_tokens": "59",
+      "prompt_tokens": "45",
+      "quality_median_ttft_ms": "6351.5",
+      "quality_median_total_ms": "6500.5",
+      "tested_at": "2026-12-10T21:12:51.402234+00:00"
+    },
+    {
+      "id": "nvidia/moonshotai/kimi-k3.1-pro",
+      "provider": "nvidia",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "13344",
+      "total_ms": "13422",
+      "completion_tokens": "41",
+      "prompt_tokens": "123",
+      "quality_median_ttft_ms": "16547",
+      "quality_median_total_ms": "16907",
+      "tested_at": "2026-12-10T21:13:05.636154+00:00",
+      "declared_context": 1048576,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "nvidia/nvidia/cosmos-reason2-8b",
+      "provider": "nvidia",
+      "modality": "multimodal",
+      "status": "INCOMPATIBLE",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "404",
+      "total_ms": "1656",
+      "tested_at": "2026-12-10T21:13:37.352577+00:00"
+    },
+    {
+      "id": "nvidia/nvidia/ising-calibration-1.5-31b",
+      "provider": "nvidia",
+      "modality": "special",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "266",
+      "total_ms": "766",
+      "completion_tokens": "35",
+      "prompt_tokens": "50",
+      "tested_at": "2026-12-10T21:13:39.443041+00:00"
+    },
+    {
+      "id": "nvidia/nvidia/llama-3.1-nemoguard-8b-topic-control",
+      "provider": "nvidia",
+      "modality": "moderation",
+      "status": "PENDING",
+      "eligibility": "cost_unverified",
+      "requires_retest_for_model_verdict": "False"
+    },
+    {
+      "id": "nvidia/nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+      "provider": "nvidia",
+      "modality": "moderation",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "563",
+      "total_ms": "563",
+      "completion_tokens": "9",
+      "prompt_tokens": "2440",
+      "tested_at": "2026-12-10T21:13:22.069761+00:00"
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "provider": "nvidia",
+      "modality": "multimodal",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "500",
+      "total_ms": "531",
+      "completion_tokens": "45",
+      "prompt_tokens": "47",
+      "quality_median_ttft_ms": "1289.0",
+      "quality_median_total_ms": "1351.5",
+      "tested_at": "2026-12-10T21:13:42.220620+00:00",
+      "declared_context": 128000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "provider": "nvidia",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "1454",
+      "total_ms": "1500",
+      "completion_tokens": "20",
+      "prompt_tokens": "25",
+      "quality_median_ttft_ms": "1437",
+      "quality_median_total_ms": "3110",
+      "tested_at": "2026-12-10T21:12:23.610559+00:00",
+      "declared_context": 128000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3.5-bolt-e4b",
+      "provider": "nvidia",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "734",
+      "total_ms": "781",
+      "completion_tokens": "5",
+      "prompt_tokens": "18",
+      "quality_median_ttft_ms": "312",
+      "quality_median_total_ms": "672",
+      "tested_at": "2026-12-10T21:12:16.883689+00:00",
+      "declared_context": 128000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3.5-content-safety",
+      "provider": "nvidia",
+      "modality": "moderation",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "297",
+      "total_ms": "297",
+      "completion_tokens": "5",
+      "prompt_tokens": "2508",
+      "tested_at": "2026-12-10T21:13:24.816286+00:00"
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+      "provider": "nvidia",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "2547",
+      "total_ms": "2562",
+      "completion_tokens": "308",
+      "prompt_tokens": "25",
+      "quality_median_ttft_ms": "3016",
+      "quality_median_total_ms": "3079",
+      "tested_at": "2026-12-10T21:12:21.671283+00:00",
+      "declared_context": 128000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "provider": "nvidia",
+      "modality": "multimodal",
+      "status": "PARTIAL",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "2313",
+      "total_ms": "2328",
+      "completion_tokens": "154",
+      "prompt_tokens": "47",
+      "tested_at": "2026-12-10T21:13:47.034676+00:00"
+    },
+    {
+      "id": "nvidia/nvidia/nvclip",
+      "provider": "nvidia",
+      "modality": "embedding",
+      "status": "DEPRECATED",
+      "eligibility": "free_tier_account_unverified"
+    },
+    {
+      "id": "nvidia/nvidia/riva-translate-4b-instruct-v2",
+      "provider": "nvidia",
+      "modality": "translation",
+      "status": "PARTIAL",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "312",
+      "total_ms": "437",
+      "completion_tokens": "12",
+      "prompt_tokens": "30",
+      "tested_at": "2026-12-10T21:13:27.969079+00:00"
+    },
+    {
+      "id": "nvidia/poolside/laguna-xs-2.1",
+      "provider": "nvidia",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "546",
+      "total_ms": "671",
+      "completion_tokens": "12",
+      "prompt_tokens": "72",
+      "tested_at": "2026-12-10T21:12:46.868912+00:00"
+    },
+    {
+      "id": "nvidia/stepfun-ai/step-5-preview",
+      "provider": "nvidia",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "http": "200",
+      "ttft_ms": "1984",
+      "total_ms": "2031",
+      "completion_tokens": "32",
+      "prompt_tokens": "20",
+      "quality_median_ttft_ms": "3351.5",
+      "quality_median_total_ms": "3562.5",
+      "tested_at": "2026-12-10T21:12:45.231968+00:00",
+      "declared_context": 128000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "nvidia/z-ai/glm-5.3-flash",
+      "provider": "nvidia",
+      "modality": "text",
+      "status": "UNAVAILABLE",
+      "eligibility": "free_tier_account_unverified",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "requires_retest_for_model_verdict": "False",
+      "total_ms": "18016",
+      "tested_at": "2026-12-10T21:12:43.135865+00:00"
+    },
+    {
+      "id": "ollama/beam",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/clef:27b",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "FAMILIA_PAGA_ID_EXATO_NAO_CONFIRMADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/deepseek-v4-pro:0813",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "FAMILIA_PAGA_ID_EXATO_NAO_CONFIRMADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/deepseek-v4.1-flash",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/deepseek-v4.1-flash:1017",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "FAMILIA_PAGA_ID_EXATO_NAO_CONFIRMADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/gemma4:31b",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "FAMILIA_PAGA_ID_EXATO_NAO_CONFIRMADO",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/glm-5.2",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/glm-5.3",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/glm-5.3-flash",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/gpt-oss:120b",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/gpt-oss:20b",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/hy4",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/inkling-2-small",
+      "provider": "ollama",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/kimi-k2.6",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/kimi-k2.7-code",
+      "provider": "ollama",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/kimi-k3",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/kimi-k3.1-pro",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/mimo-v2.6-flash",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/mimo-v2.6-pro",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/minimax-m3.1-flash",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/mistral-large-4",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PAYMENT",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "http": "402",
+      "total_ms": "1685",
+      "tested_at": "2026-12-10"
+    },
+    {
+      "id": "ollama/muse-spark-open",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "ollama/nemotron-3-super",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PAYMENT",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "True",
+      "current_account_free_quota_verified": "False",
+      "http": "402",
+      "total_ms": "2141",
+      "tested_at": "2026-12-10T22:08:48.054570+00:00"
+    },
+    {
+      "id": "ollama/nemotron-3-ultra",
+      "provider": "ollama",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "published_paid_no_verified_included_credit",
+      "access_category": "PAGO_POR_TOKEN_TABELA_OFICIAL",
+      "real_inference_evidence": "False",
+      "current_account_free_quota_verified": "False"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-2.0",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.8",
+      "price_output_usd_per_m": "1.6"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-3.0",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "3.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-3.0-mini",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.7",
+      "price_output_usd_per_m": "1.4"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-3.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "3.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-3.5-mini",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.7",
+      "price_output_usd_per_m": "1.4"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-rp-llama-3.1-8b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.8",
+      "price_output_usd_per_m": "1.6"
+    },
+    {
+      "id": "openrouter/amazon/nova-2-lite-v1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.33",
+      "price_output_usd_per_m": "2.75"
+    },
+    {
+      "id": "openrouter/amazon/nova-lite-v1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.06",
+      "price_output_usd_per_m": "0.24"
+    },
+    {
+      "id": "openrouter/amazon/nova-micro-v1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.035",
+      "price_output_usd_per_m": "0.14"
+    },
+    {
+      "id": "openrouter/amazon/nova-premier-v1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/amazon/nova-pro-v1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.8",
+      "price_output_usd_per_m": "3.2"
+    },
+    {
+      "id": "openrouter/anthracite-org/magnum-v4-72b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "10.0",
+      "price_output_usd_per_m": "50.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5.1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "10.0",
+      "price_output_usd_per_m": "50.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5.1:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "25.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5.2",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "8.0",
+      "price_output_usd_per_m": "40.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5.2:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.0",
+      "price_output_usd_per_m": "20.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-haiku-4.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-haiku-5.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/anthropic/claude-haiku-5.5:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.25"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "15.0",
+      "price_output_usd_per_m": "75.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "25.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.6",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "25.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.7",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "25.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.8",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "25.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "25.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-5.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.0",
+      "price_output_usd_per_m": "20.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-5.5:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-5:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "12.5"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-4.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "3.0",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-4.6",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "3.0",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-5.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-5.5:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/baidu/ernie-5.5-flash-preview:free",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "INCOMPATIBLE",
+      "eligibility": "cost_unverified",
+      "http": "404",
+      "total_ms": "1344",
+      "tested_at": "2026-12-10T15:47:53.441262+00:00"
+    },
+    {
+      "id": "openrouter/baidu/ernie-light-dt-1.0-intl",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.13",
+      "price_output_usd_per_m": "3.94"
+    },
+    {
+      "id": "openrouter/bytedance-seed/seed-2-1-turbo",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "2.5"
+    },
+    {
+      "id": "openrouter/bytedance-seed/seed-2.0-lite",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "2.0"
+    },
+    {
+      "id": "openrouter/bytedance-seed/seed-2.0-mini",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.4"
+    },
+    {
+      "id": "openrouter/bytedance/ui-tars-1.5-7b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.2"
+    },
+    {
+      "id": "openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2",
+      "price_output_usd_per_m": "0.9"
+    },
+    {
+      "id": "openrouter/cohere/command-a",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/cohere/command-a-plus",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "1.5"
+    },
+    {
+      "id": "openrouter/cohere/command-r-08-2024",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "openrouter/cohere/command-r-plus-08-2024",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/cohere/command-r7b-12-2024",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.0375",
+      "price_output_usd_per_m": "0.15"
+    },
+    {
+      "id": "openrouter/cohere/north-mini-code:free",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "INCOMPATIBLE",
+      "eligibility": "cost_unverified",
+      "http": "404",
+      "total_ms": "406",
+      "tested_at": "2026-12-10T15:47:54.515929+00:00"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-chat",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.32",
+      "price_output_usd_per_m": "0.89"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-chat-v3-0324",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-chat-v3.1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "0.95"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-r1-0528",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "2.15"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v3.1-terminus",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.27",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v3.2",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.28",
+      "price_output_usd_per_m": "0.42"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v3.2-exp",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.27",
+      "price_output_usd_per_m": "0.41"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.09",
+      "price_output_usd_per_m": "0.18"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.06",
+      "price_output_usd_per_m": "0.18"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-flash-0731:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.048",
+      "price_output_usd_per_m": "0.144"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-flash-vision-exp",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2156",
+      "price_output_usd_per_m": "0.6468"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.72515",
+      "price_output_usd_per_m": "1.5228"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-pro-0813",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.55",
+      "price_output_usd_per_m": "2.0"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.12",
+      "price_output_usd_per_m": "0.48"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.045",
+      "price_output_usd_per_m": "0.25"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash-1017:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.035",
+      "price_output_usd_per_m": "0.149"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.15"
+    },
+    {
+      "id": "openrouter/dots-studio/dots-3-note-preview:free",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "INCOMPATIBLE",
+      "eligibility": "cost_unverified",
+      "http": "404",
+      "total_ms": "469",
+      "tested_at": "2026-12-10T15:48:08.207670+00:00"
+    },
+    {
+      "id": "openrouter/elorian/glimpse",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.6",
+      "price_output_usd_per_m": "3.0"
+    },
+    {
+      "id": "openrouter/fireworks/ember-1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "3.0",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/google/gemini-2.5-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/google/gemini-2.5-flash-lite",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.4"
+    },
+    {
+      "id": "openrouter/google/gemini-2.5-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/google/gemini-2.5-pro-preview",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/google/gemini-3-flash-preview",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "3.0"
+    },
+    {
+      "id": "openrouter/google/gemini-3-flash-preview:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "1.5"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-lite",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "1.5"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-lite-preview",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "1.5"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-lite:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.125",
+      "price_output_usd_per_m": "0.75"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-pro-preview",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "12.0"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-pro-preview-customtools",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "12.0"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-pro-preview:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/google/gemini-3.5-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "9.0"
+    },
+    {
+      "id": "openrouter/google/gemini-3.5-flash-lite",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "2.5"
+    },
+    {
+      "id": "openrouter/google/gemini-3.5-flash-lite:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "1.25"
+    },
+    {
+      "id": "openrouter/google/gemini-3.5-flash:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "4.5"
+    },
+    {
+      "id": "openrouter/google/gemini-3.6-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "3.75"
+    },
+    {
+      "id": "openrouter/google/gemini-3.6-flash:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.375",
+      "price_output_usd_per_m": "1.875"
+    },
+    {
+      "id": "openrouter/google/gemini-3.7-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "3.75"
+    },
+    {
+      "id": "openrouter/google/gemini-3.7-flash:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.375",
+      "price_output_usd_per_m": "1.875"
+    },
+    {
+      "id": "openrouter/google/gemini-3.8-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.825",
+      "price_output_usd_per_m": "4.125"
+    },
+    {
+      "id": "openrouter/google/gemini-3.8-flash:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.375",
+      "price_output_usd_per_m": "1.875"
+    },
+    {
+      "id": "openrouter/google/gemini-4-argon",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.0",
+      "price_output_usd_per_m": "20.0"
+    },
+    {
+      "id": "openrouter/google/gemini-4-argon:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/google/gemini-4-carbon",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.0",
+      "price_output_usd_per_m": "20.0"
+    },
+    {
+      "id": "openrouter/google/gemini-4-carbon:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/google/gemini-4-hydrogen",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "7.5"
+    },
+    {
+      "id": "openrouter/google/gemini-4-hydrogen:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "3.75"
+    },
+    {
+      "id": "openrouter/google/gemini-4-neon",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "3.0",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/google/gemini-4-neon:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "7.5"
+    },
+    {
+      "id": "openrouter/google/gemini-nano-banana-2.1",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "7.5"
+    },
+    {
+      "id": "openrouter/google/gemma-2-27b-it",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.65",
+      "price_output_usd_per_m": "0.65"
+    },
+    {
+      "id": "openrouter/google/gemma-3-12b-it",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.15"
+    },
+    {
+      "id": "openrouter/google/gemma-3-27b-it",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.08",
+      "price_output_usd_per_m": "0.16"
+    },
+    {
+      "id": "openrouter/google/gemma-3-4b-it",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.1"
+    },
+    {
+      "id": "openrouter/google/gemma-4-26b-a4b-it",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.09",
+      "price_output_usd_per_m": "0.27"
+    },
+    {
+      "id": "openrouter/google/gemma-4-31b-it",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2",
+      "price_output_usd_per_m": "0.4"
+    },
+    {
+      "id": "openrouter/gryphe/mythomax-l2-13b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.08",
+      "price_output_usd_per_m": "0.11"
+    },
+    {
+      "id": "openrouter/ibm-granite/granite-4.2-8b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.06",
+      "price_output_usd_per_m": "0.15"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.0-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.021",
+      "price_output_usd_per_m": "0.063"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.0-flash-vl",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.06",
+      "price_output_usd_per_m": "0.18"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.0-tiny",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.1-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "0.9"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.2-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "0.9"
+    },
+    {
+      "id": "openrouter/inclusionai/lingsante-3.1-air-vl",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.12",
+      "price_output_usd_per_m": "0.36"
+    },
+    {
+      "id": "openrouter/inference-net/schematron-v2-small",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.23"
+    },
+    {
+      "id": "openrouter/inference-net/schematron-v2-turbo",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.03",
+      "price_output_usd_per_m": "0.15"
+    },
+    {
+      "id": "openrouter/kt/midm-k-3.0-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2",
+      "price_output_usd_per_m": "0.8"
+    },
+    {
+      "id": "openrouter/liquid/lfm-2.5-24b-a2b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.7"
+    },
+    {
+      "id": "openrouter/liquid/lfm-3-1.7b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.08",
+      "price_output_usd_per_m": "0.2"
+    },
+    {
+      "id": "openrouter/liquid/lfm-3-1.7b:free",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PARTIAL",
+      "eligibility": "explicit_free",
+      "requires_retest_for_model_verdict": "True",
+      "http": "200",
+      "total_ms": "672",
+      "completion_tokens": "16",
+      "prompt_tokens": "4037",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0",
+      "tested_at": "2026-12-10T15:48:10.420052+00:00"
+    },
+    {
+      "id": "openrouter/mancer/weaver",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-3.1-70b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.72",
+      "price_output_usd_per_m": "0.72"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-3.1-8b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.08"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-3.2-3b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.33"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-3.3-70b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.59",
+      "price_output_usd_per_m": "0.79"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-4-maverick",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.35",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-4-scout",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.3"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-guard-4-12b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.18",
+      "price_output_usd_per_m": "0.18"
+    },
+    {
+      "id": "openrouter/meta/muse-ember",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/meta/muse-glimmer-30b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "1.2"
+    },
+    {
+      "id": "openrouter/meta/muse-glimmer-30b:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.24",
+      "price_output_usd_per_m": "0.96"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-1.1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "4.25"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-1.2",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "4.25"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-1.3",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "4.25"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-open",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "4.25"
+    },
+    {
+      "id": "openrouter/meta/muse-wonder",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.0",
+      "price_output_usd_per_m": "20.0"
+    },
+    {
+      "id": "openrouter/microsoft/phi-4",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.07",
+      "price_output_usd_per_m": "0.14"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m2.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "1.2"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m2.7",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.6",
+      "price_output_usd_per_m": "1.8"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m3",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "1.2"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m3.1-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.075",
+      "price_output_usd_per_m": "0.3"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m3:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.224",
+      "price_output_usd_per_m": "0.88"
+    },
+    {
+      "id": "openrouter/mistralai/codestral-2508",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "0.9"
+    },
+    {
+      "id": "openrouter/mistralai/codestral-2508:batch",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.45"
+    },
+    {
+      "id": "openrouter/mistralai/devstral-2512",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/mistralai/ministral-14b-2512",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2",
+      "price_output_usd_per_m": "0.2"
+    },
+    {
+      "id": "openrouter/mistralai/ministral-3b-2512",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.1"
+    },
+    {
+      "id": "openrouter/mistralai/ministral-8b-2512",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.15"
+    },
+    {
+      "id": "openrouter/mistralai/ministral-8b-2512:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.075",
+      "price_output_usd_per_m": "0.075"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-large",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-large-2407",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-large-2512",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "1.5"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-large-2512:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "0.75"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-large-4-0",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.7",
+      "price_output_usd_per_m": "2.1"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-medium-3-5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "7.5"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-medium-3-5:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "3.75"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-nemo",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.029",
+      "price_output_usd_per_m": "0.03"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-saba",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-small-24b-instruct-2501",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.08"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-small-2603",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-small-2603:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.075",
+      "price_output_usd_per_m": "0.3"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-small-3.1-24b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.351",
+      "price_output_usd_per_m": "0.555"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-small-3.2-24b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.075",
+      "price_output_usd_per_m": "0.2"
+    },
+    {
+      "id": "openrouter/mistralai/mixtral-8x22b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/mistralai/pixtral-large-2502",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/mistralai/voxtral-small-24b-2507",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.3"
+    },
+    {
+      "id": "openrouter/moondream/moondream3-preview",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/moondream/moondream3.1-9b-a2b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k2-0905",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k2.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "2.5"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k2.6",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.95",
+      "price_output_usd_per_m": "4.0"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k2.7-code",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.63",
+      "price_output_usd_per_m": "3.5"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k3",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.192",
+      "price_output_usd_per_m": "15.9"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k3.1-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.253",
+      "price_output_usd_per_m": "8.1"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k3.1-pro:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.372",
+      "price_output_usd_per_m": "5.583"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k3:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.28",
+      "price_output_usd_per_m": "11.4"
+    },
+    {
+      "id": "openrouter/morph/morph-v3-fast",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.8",
+      "price_output_usd_per_m": "1.2"
+    },
+    {
+      "id": "openrouter/morph/morph-v3-fast:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.4",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "openrouter/morph/morph-v3-large",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.9",
+      "price_output_usd_per_m": "1.9"
+    },
+    {
+      "id": "openrouter/morph/morph-v3-large:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.45",
+      "price_output_usd_per_m": "0.95"
+    },
+    {
+      "id": "openrouter/motif-technologies/motif-3",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "1.2"
+    },
+    {
+      "id": "openrouter/nex-agi/nex-n2.5-mini",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/nex-agi/nex-n2.5-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/nex-agi/nex-n2.6",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/nousresearch/hermes-4-405b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "3.0"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-nano-30b-a3b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.06",
+      "price_output_usd_per_m": "0.24"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PARTIAL",
+      "eligibility": "explicit_free",
+      "requires_retest_for_model_verdict": "True",
+      "http": "200",
+      "total_ms": "406",
+      "completion_tokens": "16",
+      "prompt_tokens": "4044",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0",
+      "tested_at": "2026-12-10T15:48:12.159113+00:00"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-super-120b-a12b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.075",
+      "price_output_usd_per_m": "0.4"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-super-120b-a12b:free",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-ultra-550b-a55b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "1.2"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PARTIAL",
+      "eligibility": "explicit_free",
+      "requires_retest_for_model_verdict": "True",
+      "http": "200",
+      "total_ms": "13894",
+      "completion_tokens": "128",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0",
+      "tested_at": "2026-12-10"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-content-safety",
+      "provider": "openrouter",
+      "modality": "moderation",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-content-safety:free",
+      "provider": "openrouter",
+      "modality": "moderation",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-lightning",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.025",
+      "price_output_usd_per_m": "0.1"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-lightning:free",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "WORKS",
+      "eligibility": "explicit_free",
+      "http": "200",
+      "ttft_ms": "687",
+      "total_ms": "734",
+      "completion_tokens": "5",
+      "prompt_tokens": "4058",
+      "quality_median_ttft_ms": "360",
+      "quality_median_total_ms": "891",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0",
+      "tested_at": "2026-12-10T19:24:29.455730+00:00",
+      "declared_context": 128000,
+      "router_reasoning": true,
+      "router_tools": true
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-super-vl",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.47"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PARTIAL",
+      "eligibility": "explicit_free",
+      "requires_retest_for_model_verdict": "True",
+      "http": "200",
+      "ttft_ms": "531",
+      "total_ms": "594",
+      "completion_tokens": "3",
+      "prompt_tokens": "4097",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0",
+      "tested_at": "2026-12-10T19:24:31.318143+00:00"
+    },
+    {
+      "id": "openrouter/nvidia/switchyard",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "variable_router_price"
+    },
+    {
+      "id": "openrouter/openai/gpt-3.5-turbo-0613",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/openai/gpt-3.5-turbo-16k",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/openai/gpt-4",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/openai/gpt-4.1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "8.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-4.1-mini",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.4",
+      "price_output_usd_per_m": "1.6"
+    },
+    {
+      "id": "openrouter/openai/gpt-4.1-nano",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.4"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-2024-05-13",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-2024-08-06",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-2024-11-20",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-mini",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-mini-2024-07-18",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "openrouter/openai/gpt-5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-mini",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "2.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-nano",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.4"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-nano:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.025",
+      "price_output_usd_per_m": "0.2"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "15.0",
+      "price_output_usd_per_m": "120.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.1-codex",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.1-codex-max",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.1-codex-mini",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "2.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.75",
+      "price_output_usd_per_m": "14.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2-codex",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.75",
+      "price_output_usd_per_m": "14.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "21.0",
+      "price_output_usd_per_m": "168.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.3-codex",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.75",
+      "price_output_usd_per_m": "14.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-mini",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "4.5"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-nano",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2",
+      "price_output_usd_per_m": "1.25"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "30.0",
+      "price_output_usd_per_m": "180.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "30.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.5-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "30.0",
+      "price_output_usd_per_m": "180.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-luna",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2",
+      "price_output_usd_per_m": "1.2"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-luna-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2",
+      "price_output_usd_per_m": "1.2"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-luna-pro:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-luna:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-sol",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.5",
+      "price_output_usd_per_m": "33.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-sol-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "30.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-sol-pro:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-sol:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-terra",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "12.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-terra-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "12.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-terra-pro:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-terra:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-astra",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "10.0",
+      "price_output_usd_per_m": "50.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-astra-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "10.0",
+      "price_output_usd_per_m": "50.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-astra-pro:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "25.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-astra:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "25.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-luna",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-luna-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-luna-pro:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.25"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-luna:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.05",
+      "price_output_usd_per_m": "0.25"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-sol",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-sol-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-sol-pro:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-sol:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-sol",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-sol-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-sol-pro:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-sol:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-terra",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-terra-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-terra-pro:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "2.5"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-terra:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "2.5"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-astra",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "8.0",
+      "price_output_usd_per_m": "40.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-astra-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "8.0",
+      "price_output_usd_per_m": "40.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-astra-pro:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.0",
+      "price_output_usd_per_m": "20.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-astra:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.0",
+      "price_output_usd_per_m": "20.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-sol",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-sol-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-sol-pro:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-sol:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-chat-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "30.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-oss-120b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.09",
+      "price_output_usd_per_m": "0.36"
+    },
+    {
+      "id": "openrouter/openai/gpt-oss-120b:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.0296",
+      "price_output_usd_per_m": "0.136"
+    },
+    {
+      "id": "openrouter/openai/gpt-oss-20b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.03",
+      "price_output_usd_per_m": "0.13"
+    },
+    {
+      "id": "openrouter/openai/gpt-oss-20b:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.024",
+      "price_output_usd_per_m": "0.112"
+    },
+    {
+      "id": "openrouter/openai/gpt-oss-safeguard-20b",
+      "provider": "openrouter",
+      "modality": "moderation",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.17",
+      "price_output_usd_per_m": "0.36"
+    },
+    {
+      "id": "openrouter/openai/o3",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "8.0"
+    },
+    {
+      "id": "openrouter/openai/o3-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "20.0",
+      "price_output_usd_per_m": "80.0"
+    },
+    {
+      "id": "openrouter/openrouter/auto",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "variable_router_price"
+    },
+    {
+      "id": "openrouter/openrouter/auto-beta",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "variable_router_price"
+    },
+    {
+      "id": "openrouter/openrouter/auto-code",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "variable_router_price"
+    },
+    {
+      "id": "openrouter/openrouter/bodybuilder",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "variable_router_price"
+    },
+    {
+      "id": "openrouter/openrouter/free",
+      "provider": "openrouter",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "free_router_not_individual",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0"
+    },
+    {
+      "id": "openrouter/openrouter/fusion",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "variable_router_price"
+    },
+    {
+      "id": "openrouter/openrouter/pareto-code",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "variable_router_price"
+    },
+    {
+      "id": "openrouter/particle-ai/particle-1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.07",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/particle-ai/particle-1:free",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/perceptron/perceptron-mk1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "1.5"
+    },
+    {
+      "id": "openrouter/perceptron/perceptron-mk1.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "1.5"
+    },
+    {
+      "id": "openrouter/perplexity/sonar",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/perplexity/sonar-deep-research",
+      "provider": "openrouter",
+      "modality": "special",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "8.0"
+    },
+    {
+      "id": "openrouter/perplexity/sonar-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "3.0",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/perplexity/sonar-pro-search",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "3.0",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/perplexity/sonar-reasoning-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "8.0"
+    },
+    {
+      "id": "openrouter/poolside/laguna-s-2.1:free",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/prism-ml/ternary-bonsai-2-27b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.075",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/prism-ml/ternary-bonsai-2-9b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.08",
+      "price_output_usd_per_m": "0.13"
+    },
+    {
+      "id": "openrouter/qwen/qwen-2.5-72b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.36",
+      "price_output_usd_per_m": "0.4"
+    },
+    {
+      "id": "openrouter/qwen/qwen-2.5-coder-32b-instruct",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.66",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/qwen/qwen-plus",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.26",
+      "price_output_usd_per_m": "0.78"
+    },
+    {
+      "id": "openrouter/qwen/qwen2.5-vl-72b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.8",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-14b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.12",
+      "price_output_usd_per_m": "0.24"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-235b-a22b-2507",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.09",
+      "price_output_usd_per_m": "0.55"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-30b-a3b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.12",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-30b-a3b-instruct-2507",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.3"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-32b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.08",
+      "price_output_usd_per_m": "0.28"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-coder",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-coder-30b-a3b-instruct",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-coder-flash",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.195",
+      "price_output_usd_per_m": "0.975"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-coder-next",
+      "provider": "openrouter",
+      "modality": "code",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.12",
+      "price_output_usd_per_m": "0.8"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-next-80b-a3b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "1.1"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-vl-235b-a22b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.21",
+      "price_output_usd_per_m": "1.9"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-vl-30b-a3b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-vl-8b-instruct",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "0.75"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-122b-a10b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.26",
+      "price_output_usd_per_m": "2.08"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-27b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.26",
+      "price_output_usd_per_m": "2.6"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-35b-a3b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.14",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-397b-a17b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.45",
+      "price_output_usd_per_m": "3.0"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-9b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.083",
+      "price_output_usd_per_m": "0.122"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-flash-02-23",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.065",
+      "price_output_usd_per_m": "0.26"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-plus-02-15",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.26",
+      "price_output_usd_per_m": "1.56"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-plus-20260420",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "1.8"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.6-27b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.249",
+      "price_output_usd_per_m": "2.43"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.6-35b-a3b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.12",
+      "price_output_usd_per_m": "0.9"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.6-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1875",
+      "price_output_usd_per_m": "1.125"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.6-plus",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.325",
+      "price_output_usd_per_m": "1.95"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.7-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.03",
+      "price_output_usd_per_m": "0.13"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.7-max",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.475",
+      "price_output_usd_per_m": "4.425"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.7-plus",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2208",
+      "price_output_usd_per_m": "0.8808"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.7-plus:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.23",
+      "price_output_usd_per_m": "0.92"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-2.4t-a95b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-27b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.06",
+      "price_output_usd_per_m": "1.96"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-27b:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.16",
+      "price_output_usd_per_m": "2.0"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.113",
+      "price_output_usd_per_m": "0.382"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-max-0902",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-max-0902:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.15",
+      "price_output_usd_per_m": "3.45"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-max-prime",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.0",
+      "price_output_usd_per_m": "12.0"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-omni-flash",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.47"
+    },
+    {
+      "id": "openrouter/qwen/qwen4-max",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.425",
+      "price_output_usd_per_m": "4.275"
+    },
+    {
+      "id": "openrouter/radixark/daisyrose-27b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "1.875"
+    },
+    {
+      "id": "openrouter/recursive/flint-v1.0:free",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/reflection/beam-1.0-501b-a23b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/rekaai/reka-edge",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.1"
+    },
+    {
+      "id": "openrouter/rekaai/reka-flash-3",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.2"
+    },
+    {
+      "id": "openrouter/relace/relace-apply-3",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.85",
+      "price_output_usd_per_m": "1.25"
+    },
+    {
+      "id": "openrouter/relace/relace-search",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "3.0"
+    },
+    {
+      "id": "openrouter/ricursiveai/ripple-65b-preview",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "openrouter/sakana/fugu-max",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/sakana/fugu-ultra",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "30.0"
+    },
+    {
+      "id": "openrouter/sakana/fugu-ultra-v2",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "30.0"
+    },
+    {
+      "id": "openrouter/sao10k/l3-lunaris-8b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.04",
+      "price_output_usd_per_m": "0.05"
+    },
+    {
+      "id": "openrouter/sao10k/l3.1-euryale-70b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/scaledown/extract",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.04",
+      "price_output_usd_per_m": "0.0"
+    },
+    {
+      "id": "openrouter/scaledown/summarize",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.04",
+      "price_output_usd_per_m": "0.0"
+    },
+    {
+      "id": "openrouter/stepfun/step-3.7-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2",
+      "price_output_usd_per_m": "1.15"
+    },
+    {
+      "id": "openrouter/stepfun/step-5-preview",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/tencent/hy-mt2-1.8b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.044",
+      "price_output_usd_per_m": "0.177"
+    },
+    {
+      "id": "openrouter/tencent/hy-mt2-30b-a3b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.074",
+      "price_output_usd_per_m": "0.295"
+    },
+    {
+      "id": "openrouter/tencent/hy-mt2-7b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.074",
+      "price_output_usd_per_m": "0.295"
+    },
+    {
+      "id": "openrouter/tencent/hy3",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.0825",
+      "price_output_usd_per_m": "0.33"
+    },
+    {
+      "id": "openrouter/tencent/hy4",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.834",
+      "price_output_usd_per_m": "2.501"
+    },
+    {
+      "id": "openrouter/tencent/hy4-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.07",
+      "price_output_usd_per_m": "0.281"
+    },
+    {
+      "id": "openrouter/tencent/hy4-preview",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/thedrummer/cydonia-24b-v4.1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/thedrummer/skyfall-36b-v2",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.55",
+      "price_output_usd_per_m": "0.8"
+    },
+    {
+      "id": "openrouter/thedrummer/unslopnemo-12b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.4",
+      "price_output_usd_per_m": "0.4"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling",
+      "provider": "openrouter",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "5.0625"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.06",
+      "price_output_usd_per_m": "0.24"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling-2-small",
+      "provider": "openrouter",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling-small",
+      "provider": "openrouter",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.45",
+      "price_output_usd_per_m": "1.2"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling-small:batch",
+      "provider": "openrouter",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.36",
+      "price_output_usd_per_m": "0.96"
+    },
+    {
+      "id": "openrouter/tngtech/deepseek-r1t2-chimera",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "2.625"
+    },
+    {
+      "id": "openrouter/typesafe/jev-router",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "variable_router_price"
+    },
+    {
+      "id": "openrouter/undi95/remm-slerp-l2-13b",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/upstage/solar-mini-4-5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.01",
+      "price_output_usd_per_m": "0.04"
+    },
+    {
+      "id": "openrouter/upstage/solar-mini4",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/upstage/solar-pro-4-contributor",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.09",
+      "price_output_usd_per_m": "0.36"
+    },
+    {
+      "id": "openrouter/upstage/solar-pro4",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.15",
+      "price_output_usd_per_m": "0.6"
+    },
+    {
+      "id": "openrouter/writer/palmyra-x5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.6",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.20",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "2.5"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.20-multi-agent",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "2.5"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.3",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "2.5"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.3:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "2.0"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.6",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.6:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.6",
+      "price_output_usd_per_m": "4.8"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.7",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.7:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.6",
+      "price_output_usd_per_m": "4.8"
+    },
+    {
+      "id": "openrouter/xiaomi/mimo-v2.6-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.14",
+      "price_output_usd_per_m": "0.28"
+    },
+    {
+      "id": "openrouter/xiaomi/mimo-v2.6-flash-mopd",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/xiaomi/mimo-v2.6-pro",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.435",
+      "price_output_usd_per_m": "0.87"
+    },
+    {
+      "id": "openrouter/xiaomi/mimo-v2.6-pro-ultraspeed",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.35",
+      "price_output_usd_per_m": "8.7"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.6",
+      "price_output_usd_per_m": "2.2"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.5-air",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2",
+      "price_output_usd_per_m": "1.1"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.5v",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.6",
+      "price_output_usd_per_m": "1.8"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.6",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "2.0"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.6v",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "0.9"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.7",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.4",
+      "price_output_usd_per_m": "1.75"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.7-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.0605",
+      "price_output_usd_per_m": "0.4"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "3.2"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5-turbo",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.2",
+      "price_output_usd_per_m": "4.0"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.1",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.9394",
+      "price_output_usd_per_m": "2.9524"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.2",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.007",
+      "price_output_usd_per_m": "5.8"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.2:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "cost_unverified"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.0697",
+      "price_output_usd_per_m": "1.4"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flash",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.105",
+      "price_output_usd_per_m": "0.34"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flash:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.023",
+      "price_output_usd_per_m": "0.068"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flashx",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.37",
+      "price_output_usd_per_m": "1.25"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flashx-legal",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.37",
+      "price_output_usd_per_m": "1.25"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-prime",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.68",
+      "price_output_usd_per_m": "5.28"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3:batch",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.28",
+      "price_output_usd_per_m": "1.249"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5v-turbo",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.2",
+      "price_output_usd_per_m": "4.0"
+    },
+    {
+      "id": "openrouter/~anthropic/claude-fable-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "8.0",
+      "price_output_usd_per_m": "40.0"
+    },
+    {
+      "id": "openrouter/~anthropic/claude-haiku-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/~anthropic/claude-opus-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.0",
+      "price_output_usd_per_m": "20.0"
+    },
+    {
+      "id": "openrouter/~anthropic/claude-sonnet-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/~deepseek/deepseek-flash-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.02",
+      "price_output_usd_per_m": "0.2"
+    },
+    {
+      "id": "openrouter/~deepseek/deepseek-pro-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1386",
+      "price_output_usd_per_m": "0.4158"
+    },
+    {
+      "id": "openrouter/~deepseek/deepseek-v4-flash-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.0458",
+      "price_output_usd_per_m": "0.27"
+    },
+    {
+      "id": "openrouter/~google/gemini-flash-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "7.5"
+    },
+    {
+      "id": "openrouter/~google/gemini-pro-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.0",
+      "price_output_usd_per_m": "20.0"
+    },
+    {
+      "id": "openrouter/~moonshotai/kimi-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.192",
+      "price_output_usd_per_m": "15.9"
+    },
+    {
+      "id": "openrouter/~openai/gpt-astra-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "8.0",
+      "price_output_usd_per_m": "40.0"
+    },
+    {
+      "id": "openrouter/~openai/gpt-luna-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/~openai/gpt-mini-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "4.5"
+    },
+    {
+      "id": "openrouter/~openai/gpt-sol-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/~openai/gpt-terra-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/~x-ai/grok-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/~z-ai/glm-flash-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.0356",
+      "price_output_usd_per_m": "0.0784"
+    },
+    {
+      "id": "openrouter/~z-ai/glm-latest",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.2",
+      "price_output_usd_per_m": "4.0"
+    },
+    {
+      "id": "oc/big-pickle",
+      "provider": "oc",
+      "modality": "text",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/muse-ember-1.1-free",
+      "provider": "oc",
+      "modality": "text",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/tidepool-alpha-free",
+      "provider": "oc",
+      "modality": "text",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/seaglass-alpha-free",
+      "provider": "oc",
+      "modality": "text",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/iceman-free",
+      "provider": "oc",
+      "modality": "text",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/deepseek-v4.1-flash-free",
+      "provider": "oc",
+      "modality": "text",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/flint-v1.1-free",
+      "provider": "oc",
+      "modality": "text",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/hy4-flash-free",
+      "provider": "oc",
+      "modality": "text",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/mimo-v2.6-flash-free",
+      "provider": "oc",
+      "modality": "text",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/nemotron-3.5-lightning-free",
+      "provider": "oc",
+      "modality": "text",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/nemotron-3.5-super-vl-free",
+      "provider": "oc",
+      "modality": "multimodal",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/subq-savant-1.4-free",
+      "provider": "oc",
+      "modality": "text",
+      "status": "POLICY_BLOCKED",
+      "eligibility": "free_official_client_only",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "oc/jev-1.13-free",
+      "provider": "oc",
+      "modality": "special",
+      "status": "PENDING",
+      "eligibility": "free_offer_account_unverified",
+      "price_input_usd_per_m": "0",
+      "price_output_usd_per_m": "0"
+    },
+    {
+      "id": "openrouter/amazon/ergo-1.0",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "3.0"
+    },
+    {
+      "id": "openrouter/amazon/ergo-1.0:tee",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.765",
+      "price_output_usd_per_m": "2.385"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "5.0",
+      "price_output_usd_per_m": "25.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-haiku-4.5:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "2.5"
+    },
+    {
+      "id": "openrouter/anthropic/claude-mythos-5",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "10.0",
+      "price_output_usd_per_m": "50.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-mythos-5.1",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "10.0",
+      "price_output_usd_per_m": "50.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-mythos-5.2",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "8.0",
+      "price_output_usd_per_m": "40.0"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.1:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "7.5",
+      "price_output_usd_per_m": "37.5"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.5:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "12.5"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.6:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "12.5"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.7:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "12.5"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.8:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "12.5"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-4.6:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "7.5"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-5:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/baidu/ernie-5.5-flash-preview",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.28",
+      "price_output_usd_per_m": "1.13"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash-1017:tee",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "1.2"
+    },
+    {
+      "id": "openrouter/google/gemini-2.5-flash-image",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "2.5"
+    },
+    {
+      "id": "openrouter/google/gemini-3-pro-image",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "12.0"
+    },
+    {
+      "id": "openrouter/google/gemini-3-pro-image-preview",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.0",
+      "price_output_usd_per_m": "12.0"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-image",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "3.0"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-image-preview",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "3.0"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-lite-image",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.25",
+      "price_output_usd_per_m": "1.5"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-lite-image:batch",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.125",
+      "price_output_usd_per_m": "0.75"
+    },
+    {
+      "id": "openrouter/google/gemini-nano-banana-2.1:batch",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.75",
+      "price_output_usd_per_m": "3.75"
+    },
+    {
+      "id": "openrouter/google/gemini-nano-banana-3",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "7.5"
+    },
+    {
+      "id": "openrouter/google/gemini-omni-1.1-flash",
+      "provider": "openrouter",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "9.0"
+    },
+    {
+      "id": "openrouter/google/gemini-omni-1.2-flash",
+      "provider": "openrouter",
+      "modality": "video",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "9.0"
+    },
+    {
+      "id": "openrouter/google/gemma-4-26b-a4b-it:free",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "explicit_free",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0"
+    },
+    {
+      "id": "openrouter/google/gemma-4-26b-a4b-it:tee",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.0433",
+      "price_output_usd_per_m": "0.159"
+    },
+    {
+      "id": "openrouter/google/gemma-4-31b-it:free",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "explicit_free",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0"
+    },
+    {
+      "id": "openrouter/google/gemma-4-31b-it:tee",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.096",
+      "price_output_usd_per_m": "0.296"
+    },
+    {
+      "id": "openrouter/google/lyria-3-clip-preview",
+      "provider": "openrouter",
+      "modality": "audio",
+      "status": "PENDING",
+      "eligibility": "zero_price_account_modality_unverified",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0"
+    },
+    {
+      "id": "openrouter/google/lyria-3-pro-preview",
+      "provider": "openrouter",
+      "modality": "audio",
+      "status": "PENDING",
+      "eligibility": "zero_price_account_modality_unverified",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.2-air",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.5",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/meta/muse-ember-1.1:free",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "explicit_free",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-1.2-contributor",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.2"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-1.3-contributor",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.2"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m4",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.8",
+      "price_output_usd_per_m": "3.1"
+    },
+    {
+      "id": "openrouter/openai/gpt-4.1-mini:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2",
+      "price_output_usd_per_m": "0.8"
+    },
+    {
+      "id": "openrouter/openai/gpt-4.1:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "4.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-mini:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.075",
+      "price_output_usd_per_m": "0.3"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-image",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "10.0",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-mini:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.125",
+      "price_output_usd_per_m": "1.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-pro:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "7.5",
+      "price_output_usd_per_m": "60.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.1:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.625",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2-chat",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.75",
+      "price_output_usd_per_m": "14.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2-pro:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "10.5",
+      "price_output_usd_per_m": "84.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.875",
+      "price_output_usd_per_m": "7.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-image-2",
+      "provider": "openrouter",
+      "modality": "image",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "8.0",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-mini:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.375",
+      "price_output_usd_per_m": "2.25"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-nano:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.1",
+      "price_output_usd_per_m": "0.625"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-pro:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "15.0",
+      "price_output_usd_per_m": "90.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.25",
+      "price_output_usd_per_m": "7.5"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.5-pro:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "15.0",
+      "price_output_usd_per_m": "90.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.5:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-cyber",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "12.5",
+      "price_output_usd_per_m": "75.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-5:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.625",
+      "price_output_usd_per_m": "5.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-audio",
+      "provider": "openrouter",
+      "modality": "audio",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "2.5",
+      "price_output_usd_per_m": "10.0"
+    },
+    {
+      "id": "openrouter/openai/gpt-audio-mini",
+      "provider": "openrouter",
+      "modality": "audio",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.6",
+      "price_output_usd_per_m": "2.4"
+    },
+    {
+      "id": "openrouter/openai/o3:batch",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "4.0"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-27b:tee",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.18",
+      "price_output_usd_per_m": "1.5"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.6-27b:tee",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.249",
+      "price_output_usd_per_m": "2.43"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-27b:tee",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.034",
+      "price_output_usd_per_m": "1.25"
+    },
+    {
+      "id": "openrouter/qwen/qwen4-35b-a3b",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.024",
+      "price_output_usd_per_m": "0.144"
+    },
+    {
+      "id": "openrouter/qwen/qwen4-35b-a3b:tee",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.039",
+      "price_output_usd_per_m": "0.29"
+    },
+    {
+      "id": "openrouter/recursive/flint-v1.1:free",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "explicit_free",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0"
+    },
+    {
+      "id": "openrouter/sakana/sakana-namazu",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.9",
+      "price_output_usd_per_m": "6.0"
+    },
+    {
+      "id": "openrouter/scaledown/toolcall:free",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "explicit_free",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0"
+    },
+    {
+      "id": "openrouter/stepfun/step-5",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.0",
+      "price_output_usd_per_m": "2.7"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling-2-mini:tee",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.0241",
+      "price_output_usd_per_m": "0.0965"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.1:tee",
+      "provider": "openrouter",
+      "modality": "text",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.94",
+      "price_output_usd_per_m": "2.95"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flash:tee",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.08",
+      "price_output_usd_per_m": "0.5"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.4",
+      "provider": "openrouter",
+      "modality": "multimodal",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.4",
+      "price_output_usd_per_m": "4.4"
+    },
+    {
+      "id": "openrouter/~deepseek/deepseek-flash-latest:tee",
+      "provider": "openrouter",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.3",
+      "price_output_usd_per_m": "1.2"
+    },
+    {
+      "id": "openrouter/~google/gemini-carbon-latest",
+      "provider": "openrouter",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "4.0",
+      "price_output_usd_per_m": "20.0"
+    },
+    {
+      "id": "openrouter/~google/gemini-hydrogen-latest",
+      "provider": "openrouter",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "1.5",
+      "price_output_usd_per_m": "7.5"
+    },
+    {
+      "id": "openrouter/~google/gemini-neon-latest",
+      "provider": "openrouter",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "3.0",
+      "price_output_usd_per_m": "15.0"
+    },
+    {
+      "id": "openrouter/~moonshotai/kimi-pro-latest",
+      "provider": "openrouter",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.2403",
+      "price_output_usd_per_m": "8.1523"
+    },
+    {
+      "id": "openrouter/~recursive/flint-latest:free",
+      "provider": "openrouter",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "explicit_free",
+      "price_input_usd_per_m": "0.0",
+      "price_output_usd_per_m": "0.0"
+    },
+    {
+      "id": "openrouter/~unbiased/pareto-latest",
+      "provider": "openrouter",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "variable_router_price"
+    },
+    {
+      "id": "openrouter/~z-ai/glm-flash-latest:tee",
+      "provider": "openrouter",
+      "modality": "alias",
+      "status": "PENDING",
+      "eligibility": "paid",
+      "price_input_usd_per_m": "0.08",
+      "price_output_usd_per_m": "0.5"
+    }
+  ]
+}

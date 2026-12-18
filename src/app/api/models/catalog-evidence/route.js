@@ -11,10 +11,12 @@ export async function GET(request) {
     const db = await getAdapter();
     const since = new Date(Date.now() - 30 * 86400000).toISOString();
     const usage = db.all(`SELECT model, COUNT(*) AS requests, SUM(promptTokens) AS inputTokens, SUM(completionTokens) AS outputTokens, MAX(timestamp) AS timestamp, MAX(promptTokens) AS maxInput, SUM(cost) AS cost FROM usageHistory WHERE provider IN (?,?) AND timestamp >= ? GROUP BY model`, [id, alias, since]);
+    const lifetime = db.all(`SELECT model, COUNT(*) AS successes, MAX(timestamp) AS lastSuccessAt FROM usageHistory WHERE provider IN (?,?) AND status IN ('ok','success') GROUP BY model`, [id,alias]);
     const latest = db.all(`SELECT model,status,timestamp FROM usageHistory WHERE provider IN (?,?) AND timestamp >= ? ORDER BY timestamp DESC LIMIT 5000`, [id,alias,since]);
     const details = db.all(`SELECT model,status,timestamp,data FROM requestDetails WHERE provider IN (?,?) AND timestamp >= ? ORDER BY timestamp DESC LIMIT 500`, [id,alias,since]);
     const models = Object.create(null);
     for (const row of usage) models[row.model] = {...row};
+    for (const row of lifetime) Object.assign(models[row.model] ||= {}, {lifetimeSuccesses:row.successes,lastSuccessAt:row.lastSuccessAt});
     for (const row of latest) {
       const item = models[row.model] ||= {};
       if (!item.latestAt) Object.assign(item,{latestAt:row.timestamp,latestStatus:row.status});
