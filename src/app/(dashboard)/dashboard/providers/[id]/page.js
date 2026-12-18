@@ -15,6 +15,8 @@ import { translate } from "@/i18n/runtime";
 import { fetchSuggestedModels } from "@/shared/utils/providerModelsFetcher";
 import { getProviderCustomModelRows } from "@/shared/utils/providerCustomModels";
 import ModelRow from "./ModelRow";
+import CatalogGroups, { useCatalogEvidence } from "./CatalogGroups";
+import { benchmarkFor } from "@/shared/utils/catalogEvidence.mjs";
 import PassthroughModelsSection from "./PassthroughModelsSection";
 import CompatibleModelsSection from "./CompatibleModelsSection";
 import ConnectionRow from "./ConnectionRow";
@@ -169,6 +171,7 @@ export default function ProviderDetailPage() {
     return levels && levels.includes(thinkingMode) ? thinkingMode : null;
   };
   const providerStorageAlias = isCompatible ? providerId : providerAlias;
+  const catalogEvidence = useCatalogEvidence(providerId, providerStorageAlias);
   // Union of levels across this provider's reasoning models — drives the level picker options.
   // Include custom models too (e.g. manually added gpt-5.6-sol → max).
   const providerThinkingLevels = (() => {
@@ -1094,9 +1097,6 @@ export default function ProviderDetailPage() {
       ...models,
       ...kiloFreeModels.filter((fm) => !models.some((m) => m.id === fm.id)),
     ].filter((m) => { const k = getModelKind(m); return !k || k === "llm"; });
-    const disabledSet = new Set(disabledModelIds);
-    const displayModels = allModels.filter((m) => !disabledSet.has(m.id));
-    const disabledDisplayModels = allModels.filter((m) => disabledSet.has(m.id));
     const customModelRows = getProviderCustomModelRows({
       customModels,
       modelAliases,
@@ -1105,11 +1105,19 @@ export default function ProviderDetailPage() {
       type: "llm",
     });
 
+    const combined = new Map();
+    for (const m of [...allModels, ...catalogEvidence.catalog]) combined.set(m.id,{...combined.get(m.id),...m});
+    for (const a of benchmarkFor(providerStorageAlias)) {
+      const id = a.route.slice(providerStorageAlias.length + 1);
+      if (!combined.has(id)) combined.set(id,{id,name:id + " (historical benchmark)"});
+    }
+    for (const model of customModelRows) combined.set(model.id,{...combined.get(model.id),...model, customRow:true});
     return (
       <div className="flex flex-wrap gap-3">
-        {/* Custom models first */}
-        {customModelRows.map((model) => (
-          <ModelRow
+        <CatalogGroups providerId={providerId} alias={providerStorageAlias} rows={[...combined.values()]} disabledIds={disabledModelIds} manual={modelTestResults} evidence={catalogEvidence}
+          renderDisabled={(model)=><button className="text-sm text-primary" onClick={()=>handleEnableModel(model.id)}>Restore {model.id}</button>}
+          renderRow={(model)=>{
+            if (model.customRow) return (<ModelRow
             key={`${model.source}-${model.fullModel}`}
             model={{ id: model.id, name: model.name }}
             fullModel={`${providerDisplayAlias}/${model.id}`}
@@ -1131,10 +1139,7 @@ export default function ProviderDetailPage() {
             isFree={false}
             caps={getCaps(`${providerId}/${model.id}`)}
             thinkingSuffix={resolveThinkingSuffix(model.id)}
-          />
-        ))}
-
-        {displayModels.map((model) => {
+          />);
           const fullModel = `${providerStorageAlias}/${model.id}`;
           const oldFormatModel = `${providerId}/${model.id}`;
           const existingAlias = Object.entries(modelAliases).find(
@@ -1159,8 +1164,8 @@ export default function ProviderDetailPage() {
               thinkingSuffix={resolveThinkingSuffix(model.id)}
             />
           );
-        })}
 
+          }} />
         {/* Add model button — inline, same style as model chips */}
         <button
           onClick={() => setShowAddCustomModel(true)}
@@ -1217,25 +1222,6 @@ export default function ProviderDetailPage() {
           );
         })()}
 
-        {/* Disabled models — restorable */}
-        {disabledDisplayModels.length > 0 && (
-          <div className="w-full mt-2">
-            <p className="text-xs text-text-muted mb-2">Disabled models ({disabledDisplayModels.length}):</p>
-            <div className="flex flex-wrap gap-2">
-              {disabledDisplayModels.map((m) => (
-                <button
-                  key={m.id}
-                  onClick={() => handleEnableModel(m.id)}
-                  className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-dashed border-black/10 dark:border-white/10 text-xs text-text-muted hover:text-primary hover:border-primary/40 hover:bg-primary/5 transition-colors"
-                  title="Restore model"
-                >
-                  <span className="material-symbols-outlined text-[13px]">add</span>
-                  {m.id}
-                </button>
-              ))}
-            </div>
-          </div>
-        )}
       </div>
     );
   };
@@ -1639,7 +1625,7 @@ export default function ProviderDetailPage() {
         <div className="mb-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
             <h2 className="text-lg font-semibold">
-              {"Available Models"}
+              {"Available Models — Catalog"}
             </h2>
             {providerThinkingLevels && (
               <select

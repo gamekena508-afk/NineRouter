@@ -35,6 +35,7 @@ const debugItems = [
 ];
 
 const systemItems = [
+  { href: "/dashboard/model-evidence", label: "Model Evidence", icon: "fact_check" },
   { href: "/dashboard/proxy-pools", label: "Net Pools", icon: "lan" },
   { href: "/dashboard/skills", label: "Skills", icon: "extension" },
 ];

@@ -578,6 +578,7 @@ export default function ProfilePage() {
     <div className="max-w-2xl mx-auto px-4 sm:px-0">
       <div className="flex flex-col gap-6">
         {/* Local Mode Info */}
+        <Card><a href="/dashboard/model-evidence" className="text-primary underline font-medium">Model Evidence &amp; Benchmark</a><p className="text-sm text-text-muted">Recorded model availability, measured latency and local token usage.</p></Card>
         <Card>
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
             <div className="flex items-center gap-3 sm:gap-4">

@@ -137,9 +137,9 @@ export async function pingModelByKind(model, kind, baseUrl = `http://127.0.0.1:$
       model,
       // Claude-on-Copilot returns empty choices at max_tokens:1 (budget is spent
       // before a content token emits), so a 1-token probe yields a false negative.
-      max_tokens: 16,
+      max_tokens: 768,
       stream: false,
-      messages: [{ role: "user", content: "hi" }],
+      messages: [{ role: "user", content: "Reply with only the word OK." }],
     }),
     signal: AbortSignal.timeout(15000),
   });
@@ -179,7 +179,7 @@ export async function pingModelByKind(model, kind, baseUrl = `http://127.0.0.1:$
     };
   }
 
-  const hasChoices = Array.isArray(parsed?.choices) && parsed.choices.length > 0;
+  const hasChoices = Array.isArray(parsed?.choices) && parsed.choices.some(c => typeof c.message?.content === "string" && c.message.content.replace(/<think>[\s\S]*?(?:<\/think>|$)/g, "").trim() && c.finish_reason !== "length");
   if (!hasChoices) {
     return {
       ok: false,
