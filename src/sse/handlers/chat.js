@@ -1,3 +1,4 @@
+import { routeAllocated } from "@/shared/utils/celiaAllocation.mjs";
 import "open-sse/index.js";
 
 import {
@@ -30,6 +31,7 @@ import { getProjectIdForConnection } from "open-sse/services/projectId.js";
  * Format detection and translation handled by translator
  */
 export async function handleChat(request, clientRawRequest = null) {
+  const allocationStart = performance.now();
   const requestSignal = requestBudgetSignal(request?.signal, request?.headers?.get("x-9router-budget-ms"));
   let body;
   try {
@@ -81,6 +83,11 @@ export async function handleChat(request, clientRawRequest = null) {
   if (!modelStr) {
     log.warn("CHAT", "Missing model");
     return errorResponse(HTTP_STATUS.BAD_REQUEST, "Missing model");
+  }
+
+  if (modelStr === "celia-personagem" || modelStr === "celia-dev") {
+    return routeAllocated({body, headers:request.headers, signal:requestSignal, started:allocationStart,
+      send:(b,m,s) => handleSingleModelChat(b,m,{...clientRawRequest,body:b},request,apiKey,s,true)});
   }
 
   // Bypass naming/warmup requests before combo rotation to avoid wasting rotation slots
@@ -136,10 +143,11 @@ export async function handleChat(request, clientRawRequest = null) {
 /**
  * Handle single model chat request
  */
-async function handleSingleModelChat(body, modelStr, clientRawRequest = null, request = null, apiKey = null, requestSignal = request?.signal) {
+async function handleSingleModelChat(body, modelStr, clientRawRequest = null, request = null, apiKey = null, requestSignal = request?.signal, allocated = false) {
   const modelInfo = await getModelInfo(modelStr);
 
   // If provider is null, this might be a combo name - check and handle
+  if (allocated && !modelInfo.provider) return errorResponse(404, "Missing allocated provider");
   if (!modelInfo.provider) {
     const comboModels = await getComboModels(modelStr);
     if (comboModels) {
@@ -250,7 +258,7 @@ async function handleSingleModelChat(body, modelStr, clientRawRequest = null, re
 
     // Use shared chatCore
     const chatSettings = await getSettings();
-    const providerThinking = (chatSettings.providerThinking || {})[provider] || null;
+    const providerThinking = allocated ? null : (chatSettings.providerThinking || {})[provider] || null;
     if (requestSignal?.aborted) return errorResponse(abortStatus(requestSignal), "Request cancelled or deadline exceeded");
     const result = await handleChatCore({
       requestSignal,
@@ -263,15 +271,15 @@ async function handleSingleModelChat(body, modelStr, clientRawRequest = null, re
       userAgent,
       apiKey,
       ccFilterNaming: !!chatSettings.ccFilterNaming,
-      rtkEnabled: !!chatSettings.rtkEnabled,
-      headroomEnabled: !!chatSettings.headroomEnabled,
+      rtkEnabled: !allocated && !!chatSettings.rtkEnabled,
+      headroomEnabled: !allocated && !!chatSettings.headroomEnabled,
       headroomUrl: chatSettings.headroomUrl || DEFAULT_HEADROOM_URL,
       headroomCompressUserMessages: !!chatSettings.headroomCompressUserMessages,
-      cavemanEnabled: !!chatSettings.cavemanEnabled,
+      cavemanEnabled: !allocated && !!chatSettings.cavemanEnabled,
       cavemanLevel: chatSettings.cavemanLevel || "full",
-      ponytailEnabled: !!chatSettings.ponytailEnabled,
+      ponytailEnabled: !allocated && !!chatSettings.ponytailEnabled,
       ponytailLevel: chatSettings.ponytailLevel || "full",
-      pxpipeEnabled: !!chatSettings.pxpipeEnabled,
+      pxpipeEnabled: !allocated && !!chatSettings.pxpipeEnabled,
       pxpipeMinChars: chatSettings.pxpipeMinChars,
       pxpipeTimeoutMs: chatSettings.pxpipeTimeoutMs,
       // Lazily warms the in-process module on first use; null when not installed (fail-open)
@@ -300,6 +308,7 @@ async function handleSingleModelChat(body, modelStr, clientRawRequest = null, re
     // Mark account unavailable (auto-calculates cooldown with exponential backoff, or precise resetsAtMs)
     const { shouldFallback } = await markAccountUnavailable(credentials.connectionId, result.status, result.error, provider, model, result.resetsAtMs);
 
+    if (allocated) return result.response;
     if (shouldFallback) {
       const isCodexUsageLimit = provider === "codex" && result.status === 429 && /usage limit|limit has been reached/i.test(String(result.error || ""));
       if (isCodexUsageLimit) {

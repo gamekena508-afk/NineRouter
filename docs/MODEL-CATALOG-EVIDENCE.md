@@ -25,3 +25,15 @@ Do not automatically change disabled models, routing, combos, or provider accoun
 The Kutter V17/V19 generator references a 657-row 2026-12-10 audit. 656 model identifiers were imported; one non-model pending-catalog placeholder was omitted. Historical status, timing, token counts and eligibility are preserved without raw prompts, credentials or account details. Cloudflare: Llama 70B, Mistral Small 24B and Qwen2.5 Coder 32B had HTTP 200; DeepSeek distill and QwQ are deprecated. A fresh 429 does not erase prior success. The provider groups add Previously working / current issues and lifetime successful local log counts. Pending and protocol ambiguity are not permanent model failures. Free tier/trial availability is historical and account-dependent.
 
 Deployment: user-requested interface updates are complete only after building and restarting the actual router serving port 20127, verifying new PID/build/HTTP health and opening the impacted provider page. Preserve data, routes and other services; report any unmet verification explicitly.
+
+
+## Exclusive allocation · v110
+
+The dashboard at /dashboard/model-evidence reads /api/models/allocation. The first panel shows process-local attempts (last 100, reset at restart), the configured routes and the start time. Percentiles cover attempts, including errors. First block is measured when the gateway reads response bytes. It may be the complete body. Blank token counts mean no usage was returned. The benchmark below is historical.
+
+POST /v1/chat/completions accepts celia-personagem and celia-dev. Both use X-Celia-Trace-Id and X-Celia-Budget-Ms. See src/shared/utils/celiaAllocation.mjs for ordered candidates, normalization, circuit scope and response validation. The upstream adapter receives the resolved model. Responses are buffered until completion. Standard model IDs keep their existing routing. Do not interpret metadata as entitlement or a verified free balance.
+
+Run node scripts/check-allocation.mjs to compare [the inventory](allocation-catalog.json) against the static registry, audit, benchmark, provider exclusivity and activation rules. Use --write after reviewing source updates. This union includes historical-only IDs. It is not the connected account listing. The nine combinations of primary, fallback and inactive per provider exclude the four simultaneous assignments. Absence of a result is pending evidence. No provider has been deleted. Run node --test tests/unit/celiaAllocation.node.test.mjs tests/unit/catalog-evidence.test.mjs before deployment.
+
+### Reconciliação do snapshot 18/12 — v112
+O snapshot original de 716 IDs (SHA-256 registrado no JSON de origem) foi recuperado. A união exata inclui 38 IDs históricos antes ausentes, sem promoção automática de disponibilidade, preço ou alocação. A checagem node scripts/check-allocation.mjs verifica os 716 IDs e a igualdade do inventário gerado. Oferta, histórico, benchmark e execução corrente permanecem distintos. Filtros de sucesso, erro e oferta foram acrescentados. 15 testes aprovados neste checkout. Sem nova inferência externa nem publicação.

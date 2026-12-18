@@ -1,0 +1,5018 @@
+{
+  "date": "2026-12-18",
+  "sha256": "66eb4eff241f7591abf90f1639f1982580ff3595c3d3b631868c953c69675a56",
+  "rows": [
+    {
+      "id": "cx/gpt-6-luna",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Piloto",
+      "offer": "unknown"
+    },
+    {
+      "id": "groq/openai/gpt-oss-120b",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Piloto",
+      "offer": "conditional"
+    },
+    {
+      "id": "groq/qwen/qwen3.8-27b",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Piloto",
+      "offer": "conditional"
+    },
+    {
+      "id": "groq/openai/gpt-oss-20b",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Piloto",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3.5-bolt-e4b",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Piloto",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "modality": "multimodal",
+      "audit": "PARTIAL",
+      "state": "Piloto",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Piloto",
+      "offer": "conditional"
+    },
+    {
+      "id": "cf/@cf/meta/llama-3.1-70b-instruct-fp8-fast",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Condicional",
+      "offer": "conditional"
+    },
+    {
+      "id": "groq/qwen/qwen3.6-27b",
+      "modality": "text",
+      "audit": "PARTIAL",
+      "state": "Condicional",
+      "offer": "conditional"
+    },
+    {
+      "id": "cx/gpt-5.6-luna",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Condicional",
+      "offer": "conditional"
+    },
+    {
+      "id": "cf/@cf/qwen/qwen2.5-coder-32b-instruct",
+      "modality": "code",
+      "audit": "WORKS",
+      "state": "Condicional",
+      "offer": "conditional"
+    },
+    {
+      "id": "cf/@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Condicional",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "modality": "multimodal",
+      "audit": "WORKS",
+      "state": "Condicional",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/poolside/laguna-xs-2.1",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Condicional",
+      "offer": "conditional"
+    },
+    {
+      "id": "gemini/gemini-flash-lite-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Condicional",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/gemini-3.1-flash-lite-preview",
+      "modality": "text",
+      "audit": "DEPRECATED",
+      "state": "Condicional",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/gemini-3.1-flash-lite",
+      "modality": "text",
+      "audit": "UNAVAILABLE",
+      "state": "Condicional",
+      "offer": "conditional"
+    },
+    {
+      "id": "gemini/gemini-3.5-flash-lite",
+      "modality": "text",
+      "audit": "RATE_LIMIT",
+      "state": "Condicional",
+      "offer": "conditional"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "modality": "multimodal",
+      "audit": "PARTIAL",
+      "state": "Condicional",
+      "offer": "free"
+    },
+    {
+      "id": "cx/gpt-5.6-terra",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Condicional",
+      "offer": "conditional"
+    },
+    {
+      "id": "cx/gpt-5.6-luna-review",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Condicional",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-5.6-terra-review",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Condicional",
+      "offer": "unknown"
+    },
+    {
+      "id": "groq/allam-2-7b",
+      "modality": "text",
+      "audit": "PARTIAL",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/daily-co/phonellm-mini-alpha-2",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/google/gemma-4-26b-a4b-it",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/ibm-granite/granite-4.0-h-micro",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/meta/llama-3.2-3b-instruct",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/meta/llama-4-scout-17b-16e-instruct",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/meta/llama-guard-3-8b",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/mistral/mistral-7b-instruct-v0.1",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/moonshotai/kimi-k2.6",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/qwen/qwen3-30b-a3b-fp8",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/qwen/qwen3.8-27b",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/zai-org/glm-4.7-flash",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-5.4",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-5.4-mini",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-5.4-mini-review",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-5.4-review",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-5.5",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-5.5-review",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-5.6-sol",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-5.6-sol-review",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-6-astra",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/gemini-2.5-flash",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/gemma-4-31b-it",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "groq/llama-3.3-70b-versatile",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/google/diffusiongemma-26b-a4b-it",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/google/gemma-4-31b-it",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/ising-calibration-1.5-31b",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/meta/llama-3.2-11b-vision-instruct",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/minimaxai/minimax-m3",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/nemotron-3-super-120b-a12b",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-bolt-e4b",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-content-safety",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/z-ai/glm-5.2",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "oc/deepseek-v4-flash-free",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "oc/ling-3.0-flash-free",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "oc/mimo-v2.5-free",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "oc/nemotron-3-ultra-free",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "oc/north-mini-code-free",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "ollama/minimax-m2.5",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "ollama/minimax-m3",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/apodex/apodex-1.1-mini:free",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/free",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/google/gemma-4-26b-a4b-it:free",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Histórico a retestar",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/google/gemma-4-31b-it:free",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Histórico a retestar",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.0-flash:free",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/poolside/laguna-xs-2.1:free",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-27b:free",
+      "modality": "desconhecida",
+      "audit": "—",
+      "state": "Histórico a retestar",
+      "offer": "free"
+    },
+    {
+      "id": "gemini/gemini-3-flash-preview",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Retestar",
+      "offer": "conditional"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3:free",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Retestar",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/dots-studio/dots-3-note-preview:free",
+      "modality": "text",
+      "audit": "INCOMPATIBLE",
+      "state": "Reprovado V2",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+      "modality": "multimodal",
+      "audit": "PARTIAL",
+      "state": "Reprovado V2",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/liquid/lfm-3-1.7b:free",
+      "modality": "text",
+      "audit": "PARTIAL",
+      "state": "Reprovado V2",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-lightning:free",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Reprovado V2",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/baidu/ernie-5.5-flash-preview:free",
+      "modality": "text",
+      "audit": "INCOMPATIBLE",
+      "state": "Reprovado V2",
+      "offer": "free"
+    },
+    {
+      "id": "gemini/gemini-3.8-flash",
+      "modality": "text",
+      "audit": "TEST_CONFIG_ERROR",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "gemini/gemini-4-hydrogen",
+      "modality": "text",
+      "audit": "PARTIAL",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/stepfun-ai/step-5-preview",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/mistralai/mistral-large-4-1t-a52b",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/minimaxai/minimax-m3.1-flash",
+      "modality": "text",
+      "audit": "UNAVAILABLE",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "gemini/gemini-3.6-flash",
+      "modality": "text",
+      "audit": "UNAVAILABLE",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "modality": "text",
+      "audit": "PARTIAL",
+      "state": "Reprovado V2",
+      "offer": "free"
+    },
+    {
+      "id": "nvidia/moonshotai/kimi-k3.1-pro",
+      "modality": "text",
+      "audit": "WORKS",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/z-ai/glm-5.3-flash",
+      "modality": "text",
+      "audit": "UNAVAILABLE",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "cx/gpt-6.1-sol",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Reprovado V2",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-6.2-sol",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Reprovado V2",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/gemini-3.5-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "gemini/gemini-3.7-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "gemini/gemini-4-argon",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "paid"
+    },
+    {
+      "id": "gemini/gemini-4-carbon",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "paid"
+    },
+    {
+      "id": "gemini/gemini-4-neon",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "paid"
+    },
+    {
+      "id": "gemini/gemini-flash-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/gemma-4-26b-a4b-it",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/google/gemma-3-12b-it",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/google/gemma-3-4b-it",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-super-120b-a12b:free",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/particle-ai/particle-1:free",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/poolside/laguna-s-2.1:free",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/recursive/flint-v1.0:free",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/recursive/flint-v1.1:free",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Reprovado V2",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/cohere/north-mini-code:free",
+      "modality": "code",
+      "audit": "INCOMPATIBLE",
+      "state": "Bloqueado/erro",
+      "offer": "free"
+    },
+    {
+      "id": "nvidia/nvidia/cosmos-reason2-8b",
+      "modality": "multimodal",
+      "audit": "INCOMPATIBLE",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "ollama/mistral-large-4",
+      "modality": "text",
+      "audit": "PAYMENT",
+      "state": "Bloqueado/erro",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/nemotron-3-super",
+      "modality": "text",
+      "audit": "PAYMENT",
+      "state": "Bloqueado/erro",
+      "offer": "paid"
+    },
+    {
+      "id": "mmf/mimo-auto",
+      "modality": "text",
+      "audit": "UNAVAILABLE",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/deepseek-v3-1-250821",
+      "modality": "text",
+      "audit": "DEPRECATED",
+      "state": "Bloqueado/erro",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf/@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+      "modality": "text",
+      "audit": "DEPRECATED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "cf/@cf/qwen/qwq-32b",
+      "modality": "text",
+      "audit": "DEPRECATED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "gemini/gemini-omni-flash-preview",
+      "modality": "multimodal",
+      "audit": "DEPRECATED",
+      "state": "Bloqueado/erro",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/bigcode/starcoder2-15b",
+      "modality": "code",
+      "audit": "DEPRECATED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/big-pickle",
+      "modality": "text",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/deepseek-v4.1-flash-free",
+      "modality": "text",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/flint-v1.1-free",
+      "modality": "text",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/hy4-flash-free",
+      "modality": "text",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/iceman-free",
+      "modality": "text",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/mimo-v2.6-flash-free",
+      "modality": "text",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/muse-ember-1.1-free",
+      "modality": "text",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/nemotron-3.5-lightning-free",
+      "modality": "text",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/nemotron-3.5-super-vl-free",
+      "modality": "multimodal",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/seaglass-alpha-free",
+      "modality": "text",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/subq-savant-1.4-free",
+      "modality": "text",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/tidepool-alpha-free",
+      "modality": "text",
+      "audit": "POLICY_BLOCKED",
+      "state": "Bloqueado/erro",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/deepseek-v4-1-flash-economy-261017",
+      "modality": "text",
+      "audit": "INCONCLUSIVE",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/deepseek-v4-1-flash-260910",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/deepseek-v4-1-flash-261017",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/deepseek-v4-flash-260425",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/deepseek-v4-flash-ga-260731",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/deepseek-v4-pro-260425",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/deepseek-v4-pro-ga-260813",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/dola-seed-2-1-turbo-260628",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/glm-5-2-260617",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/glm-5-3-flash-260828",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/seed-2-0-lite-260428",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/seed-2-0-mini-260428",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "conditional"
+    },
+    {
+      "id": "cx/gpt-6-sol",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-6.1-terra",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-6.2-astra",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "cx/gpt-6.3-astra",
+      "modality": "llm",
+      "audit": "—",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/gemini-3.1-pro-preview-customtools",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/gemini-pro-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/amazon/nova-premier-v1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/anthracite-org/magnum-v4-72b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/google/gemini-2.5-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/google/gemini-2.5-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.0-tiny",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/mancer/weaver",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/meta/muse-ember-1.1:free",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/mistralai/devstral-2512",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-large",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-large-2407",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-saba",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/mistralai/mixtral-8x22b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/moondream/moondream3-preview",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/moondream/moondream3.1-9b-a2b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k2-0905",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/nex-agi/nex-n2.5-mini",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/nex-agi/nex-n2.5-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/nex-agi/nex-n2.6",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/nvidia/switchyard",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/openai/gpt-3.5-turbo-0613",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/openai/gpt-3.5-turbo-16k",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/openai/gpt-4",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/openrouter/auto",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/openrouter/auto-beta",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/openrouter/auto-code",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/openrouter/bodybuilder",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/openrouter/fusion",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/openrouter/pareto-code",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/sao10k/l3.1-euryale-70b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/scaledown/toolcall:free",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/stepfun/step-5-preview",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/tencent/hy4-preview",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/typesafe/jev-router",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/undi95/remm-slerp-l2-13b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/upstage/solar-mini4",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.2:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Sem teste suficiente",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/gemini-omni-1.1-flash",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "gemini/gemini-omni-1.2-flash",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/beam",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/clef:27b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/deepseek-v4-pro:0813",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/deepseek-v4.1-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/deepseek-v4.1-flash:1017",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/gemma4:31b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/glm-5.2",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/glm-5.3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/glm-5.3-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/gpt-oss:120b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/gpt-oss:20b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/hy4",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/kimi-k2.6",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/kimi-k2.7-code",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/kimi-k3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/kimi-k3.1-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/mimo-v2.6-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/mimo-v2.6-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/minimax-m3.1-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/muse-spark-open",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "ollama/nemotron-3-ultra",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-2.0",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-3.0",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-3.0-mini",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-3.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-3.5-mini",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/aion-labs/aion-rp-llama-3.1-8b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/amazon/ergo-1.0",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/amazon/ergo-1.0:tee",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/amazon/nova-2-lite-v1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/amazon/nova-lite-v1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/amazon/nova-micro-v1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/amazon/nova-pro-v1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5.1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5.1:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5.2",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5.2:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-fable-5:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-haiku-4.5:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-haiku-5.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-haiku-5.5:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-mythos-5",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-mythos-5.1",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-mythos-5.2",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.1:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.5:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.6",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.6:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.7",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.7:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.8",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-4.8:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-5.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-5.5:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-opus-5:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-4.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-4.6",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-4.6:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-5.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-5.5:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/anthropic/claude-sonnet-5:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/baidu/ernie-5.5-flash-preview",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/baidu/ernie-light-dt-1.0-intl",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/bytedance-seed/seed-2-1-turbo",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/bytedance-seed/seed-2.0-lite",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/bytedance-seed/seed-2.0-mini",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/bytedance/ui-tars-1.5-7b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/cohere/command-a",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/cohere/command-a-plus",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/cohere/command-r-08-2024",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/cohere/command-r-plus-08-2024",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/cohere/command-r7b-12-2024",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-chat",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-chat-v3-0324",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-chat-v3.1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-r1-0528",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v3.1-terminus",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v3.2",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v3.2-exp",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-flash-0731",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-flash-0731:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-flash-vision-exp",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-pro-0813",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash-1017:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash-1017:tee",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/elorian/glimpse",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/fireworks/ember-1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-2.5-flash-lite",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-2.5-pro-preview",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3-flash-preview",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3-flash-preview:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-lite",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-lite-preview",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-lite:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-pro-preview",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-pro-preview-customtools",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-pro-preview:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.5-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.5-flash-lite",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.5-flash-lite:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.5-flash:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.6-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.6-flash:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.7-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.7-flash:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.8-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.8-flash:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-4-argon",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-4-argon:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-4-carbon",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-4-carbon:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-4-hydrogen",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-4-hydrogen:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-4-neon",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-4-neon:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemma-2-27b-it",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemma-3-12b-it",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemma-3-27b-it",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemma-3-4b-it",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemma-4-26b-a4b-it",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemma-4-26b-a4b-it:tee",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemma-4-31b-it",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemma-4-31b-it:tee",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/gryphe/mythomax-l2-13b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/ibm-granite/granite-4.2-8b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.0-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.0-flash-vl",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.1-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.2-air",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/inclusionai/ling-3.2-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/inclusionai/lingsante-3.1-air-vl",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/inference-net/schematron-v2-small",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/inference-net/schematron-v2-turbo",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/kt/midm-k-3.0-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/liquid/lfm-2.5-24b-a2b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/liquid/lfm-3-1.7b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-3.1-70b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-3.1-8b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-3.2-3b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-3.3-70b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-4-maverick",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-4-scout",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta-llama/llama-guard-4-12b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta/muse-ember",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta/muse-glimmer-30b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta/muse-glimmer-30b:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-1.1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-1.2",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-1.2-contributor",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-1.3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-1.3-contributor",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta/muse-spark-open",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/meta/muse-wonder",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/microsoft/phi-4",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m2.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m2.7",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m3.1-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m3:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/minimax/minimax-m4",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/codestral-2508",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/codestral-2508:batch",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/ministral-14b-2512",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/ministral-3b-2512",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/ministral-8b-2512",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/ministral-8b-2512:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-large-2512",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-large-2512:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-large-4-0",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-medium-3-5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-medium-3-5:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-nemo",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-small-24b-instruct-2501",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-small-2603",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-small-2603:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-small-3.1-24b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/mistral-small-3.2-24b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/pixtral-large-2502",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/mistralai/voxtral-small-24b-2507",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k2.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k2.6",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k2.7-code",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k3.1-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k3.1-pro:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/moonshotai/kimi-k3:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/morph/morph-v3-fast",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/morph/morph-v3-fast:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/morph/morph-v3-large",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/morph/morph-v3-large:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/motif-technologies/motif-3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/nousresearch/hermes-4-405b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-nano-30b-a3b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-super-120b-a12b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-ultra-550b-a55b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-lightning",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-super-vl",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4.1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4.1-mini",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4.1-mini:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4.1-nano",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4.1:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-2024-05-13",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-2024-08-06",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-2024-11-20",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-mini",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-mini-2024-07-18",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o-mini:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-4o:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-mini",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-mini:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-nano",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-nano:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-pro:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.1-codex",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.1-codex-max",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.1-codex-mini",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.1:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2-chat",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2-codex",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2-pro:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.2:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.3-codex",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-mini",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-mini:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-nano",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-nano:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-pro:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.5-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.5-pro:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.5:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-cyber",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-luna",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-luna-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-luna-pro:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-luna:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-sol",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-sol-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-sol-pro:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-sol:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-terra",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-terra-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-terra-pro:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.6-terra:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-astra",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-astra-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-astra-pro:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-astra:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-luna",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-luna-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-luna-pro:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-luna:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-sol",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-sol-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-sol-pro:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6-sol:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-sol",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-sol-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-sol-pro:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-sol:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-terra",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-terra-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-terra-pro:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.1-terra:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-astra",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-astra-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-astra-pro:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-astra:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-sol",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-sol-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-sol-pro:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-6.2-sol:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-chat-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-oss-120b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-oss-120b:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-oss-20b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-oss-20b:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/o3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/o3-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/o3:batch",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/particle-ai/particle-1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/perceptron/perceptron-mk1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/perceptron/perceptron-mk1.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/perplexity/sonar",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/perplexity/sonar-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/perplexity/sonar-pro-search",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/perplexity/sonar-reasoning-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/prism-ml/ternary-bonsai-2-27b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/prism-ml/ternary-bonsai-2-9b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen-2.5-72b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen-2.5-coder-32b-instruct",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen-plus",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen2.5-vl-72b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-14b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-235b-a22b-2507",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-30b-a3b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-30b-a3b-instruct-2507",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-32b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-coder",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-coder-30b-a3b-instruct",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-coder-flash",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-coder-next",
+      "modality": "code",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-next-80b-a3b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-vl-235b-a22b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-vl-30b-a3b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3-vl-8b-instruct",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-122b-a10b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-27b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-27b:tee",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-35b-a3b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-397b-a17b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-9b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-flash-02-23",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-plus-02-15",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.5-plus-20260420",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.6-27b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.6-27b:tee",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.6-35b-a3b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.6-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.6-plus",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.7-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.7-max",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.7-plus",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.7-plus:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-2.4t-a95b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-27b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-27b:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-27b:tee",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-max-0902",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-max-0902:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-max-prime",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-omni-flash",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen4-35b-a3b",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen4-35b-a3b:tee",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/qwen/qwen4-max",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/radixark/daisyrose-27b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/reflection/beam-1.0-501b-a23b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/rekaai/reka-edge",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/rekaai/reka-flash-3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/relace/relace-apply-3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/relace/relace-search",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/ricursiveai/ripple-65b-preview",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/sakana/fugu-max",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/sakana/fugu-ultra",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/sakana/fugu-ultra-v2",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/sakana/sakana-namazu",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/sao10k/l3-lunaris-8b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/scaledown/extract",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/scaledown/summarize",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/stepfun/step-3.7-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/stepfun/step-5",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/tencent/hy-mt2-1.8b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/tencent/hy-mt2-30b-a3b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/tencent/hy-mt2-7b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/tencent/hy3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/tencent/hy4",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/tencent/hy4-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/thedrummer/cydonia-24b-v4.1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/thedrummer/skyfall-36b-v2",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/thedrummer/unslopnemo-12b",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling-2-mini:tee",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/tngtech/deepseek-r1t2-chimera",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/upstage/solar-mini-4-5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/upstage/solar-pro-4-contributor",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/upstage/solar-pro4",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/writer/palmyra-x5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.20",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.20-multi-agent",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.3:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.6",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.6:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.7",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/x-ai/grok-4.7:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/xiaomi/mimo-v2.6-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/xiaomi/mimo-v2.6-flash-mopd",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/xiaomi/mimo-v2.6-pro",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/xiaomi/mimo-v2.6-pro-ultraspeed",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.5-air",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.5v",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.6",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.6v",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.7",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-4.7-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5-turbo",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.1",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.1:tee",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.2",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flash",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flash:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flash:tee",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flashx",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flashx-legal",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-prime",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3:batch",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.4",
+      "modality": "multimodal",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5v-turbo",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~anthropic/claude-fable-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~anthropic/claude-haiku-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~anthropic/claude-opus-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~anthropic/claude-sonnet-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~deepseek/deepseek-flash-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~deepseek/deepseek-pro-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~deepseek/deepseek-v4-flash-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~google/gemini-flash-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~google/gemini-pro-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~moonshotai/kimi-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~openai/gpt-astra-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~openai/gpt-luna-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~openai/gpt-mini-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~openai/gpt-sol-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~openai/gpt-terra-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~x-ai/grok-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~z-ai/glm-flash-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~z-ai/glm-latest",
+      "modality": "text",
+      "audit": "PENDING",
+      "state": "Pago fora da política",
+      "offer": "paid"
+    },
+    {
+      "id": "gpt-6-luna",
+      "modality": "alias",
+      "audit": "WORKS",
+      "state": "Alias",
+      "offer": "unknown"
+    },
+    {
+      "id": "cf",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "unknown"
+    },
+    {
+      "id": "codex-ag-reserva",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "unknown"
+    },
+    {
+      "id": "codex-com-reserva",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "unknown"
+    },
+    {
+      "id": "gpt-5.6-luna",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "unknown"
+    },
+    {
+      "id": "gpt-5.6-terra",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "unknown"
+    },
+    {
+      "id": "kurt",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/openrouter/free",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "conditional"
+    },
+    {
+      "id": "openrouter/~deepseek/deepseek-flash-latest:tee",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~google/gemini-carbon-latest",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~google/gemini-hydrogen-latest",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~google/gemini-neon-latest",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~moonshotai/kimi-pro-latest",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/~recursive/flint-latest:free",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/~unbiased/pareto-latest",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/~z-ai/glm-flash-latest:tee",
+      "modality": "alias",
+      "audit": "PENDING",
+      "state": "Alias",
+      "offer": "paid"
+    },
+    {
+      "id": "nvidia/nvidia/nemotron-3.5-content-safety",
+      "modality": "moderation",
+      "audit": "WORKS",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "groq/meta-llama/llama-prompt-guard-2-86m",
+      "modality": "moderation",
+      "audit": "WORKS",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "groq/openai/gpt-oss-safeguard-20b",
+      "modality": "moderation",
+      "audit": "WORKS",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "groq/meta-llama/llama-prompt-guard-2-22m",
+      "modality": "moderation",
+      "audit": "WORKS",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/nvidia/riva-translate-4b-instruct-v2",
+      "modality": "translation",
+      "audit": "PARTIAL",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+      "modality": "moderation",
+      "audit": "WORKS",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/nvidia/ising-calibration-1.5-31b",
+      "modality": "special",
+      "audit": "WORKS",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "gemini/gemini-robotics-er-2-preview",
+      "modality": "special",
+      "audit": "PARTIAL",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/fastino/gliner2-pii",
+      "modality": "special",
+      "audit": "WORKS",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/dola-seedream-5-0-flash-260915",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/dola-seedream-5-0-pro-260628",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/dola-seedream-5-5-261028",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/dreamina-seedance-2-0-260128",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/dreamina-seedance-2-0-fast-260128",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/dreamina-seedance-2-0-mini-260615",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/dreamina-seedance-2-5-260628",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/dreamina-seedance-2-5-flash-261115",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/hitem3d-2-0-251223",
+      "modality": "3d",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "bpm/hyper3d-gen2-260112",
+      "modality": "3d",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "bpm/seed-translation-250915",
+      "modality": "translation",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "bpm/seedance-1-0-pro-250528",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/seedance-1-0-pro-fast-251015",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/seedream-3-0-t2i-250415",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "bpm/seedream-4-0-20260415",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "bpm/seedream-4-0-250828",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/seedream-4-5-251128",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "bpm/seedream-5-0-260128",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "gemini/antigravity-preview-05-2026",
+      "modality": "special",
+      "audit": "DEPRECATED",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/antigravity-preview-09-2026",
+      "modality": "special",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/antigravity-preview-latest",
+      "modality": "special",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/deep-research-max-preview-04-2026",
+      "modality": "special",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/deep-research-preview-04-2026",
+      "modality": "special",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/gemini-2.5-computer-use-preview-10-2025",
+      "modality": "special",
+      "audit": "DEPRECATED",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "gemini/gemini-nano-banana-2.1",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "gemini/nano-banana-pro-preview",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "groq/canopylabs/orpheus-arabic-saudi",
+      "modality": "tts",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "groq/canopylabs/orpheus-v1-english",
+      "modality": "tts",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "nvidia/nvidia/llama-3.1-nemoguard-8b-topic-control",
+      "modality": "moderation",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "nvidia/nvidia/nvclip",
+      "modality": "embedding",
+      "audit": "DEPRECATED",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "oc/jev-1.13-free",
+      "modality": "special",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "conditional"
+    },
+    {
+      "id": "ollama/inkling-2-small",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-2.5-flash-image",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3-pro-image",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3-pro-image-preview",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-image",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-image-preview",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-lite-image",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-3.1-flash-lite-image:batch",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-nano-banana-2.1",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-nano-banana-2.1:batch",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-nano-banana-3",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-omni-1.1-flash",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/gemini-omni-1.2-flash",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/google/lyria-3-clip-preview",
+      "modality": "audio",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/google/lyria-3-pro-preview",
+      "modality": "audio",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-content-safety",
+      "modality": "moderation",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "unknown"
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-content-safety:free",
+      "modality": "moderation",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "free"
+    },
+    {
+      "id": "openrouter/openai/gpt-5-image",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-5.4-image-2",
+      "modality": "image",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-audio",
+      "modality": "audio",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-audio-mini",
+      "modality": "audio",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/openai/gpt-oss-safeguard-20b",
+      "modality": "moderation",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/perplexity/sonar-deep-research",
+      "modality": "special",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling-2-mini",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling-2-small",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling-small",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling-small:batch",
+      "modality": "video",
+      "audit": "PENDING",
+      "state": "Fora das duas frentes",
+      "offer": "paid"
+    }
+  ]
+}
